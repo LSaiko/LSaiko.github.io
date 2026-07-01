@@ -359,9 +359,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offse
         <div class="card-tags"><span class="chip">21 CFR 820</span><span class="chip">Claude</span><span class="chip">QMS</span></div>
         <span class="card-link">View repo →</span>
       </a>
-      <a class="card reveal" href="https://github.com/LSaiko/pfmea-template" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">pfmea-template</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">AIAG-VDA 2019 pFMEA generator suite across 3 device scenarios (CNC machining, injection molding, sterile packaging). Python + openpyxl, mapped to ISO 13485 / ISO 11607.</div>
+      <a class="card reveal" href="https://github.com/LSaiko/foremode" target="_blank" rel="noreferrer">
+        <div class="card-top"><span class="card-name">foremode</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
+        <div class="card-desc">AIAG-VDA 2019 pFMEA generator suite across 3 device scenarios (CNC machining, injection molding, sterile packaging). Python + openpyxl, mapped to ISO 13485 / ISO 11607. Live project page at lsaiko.github.io/foremode.</div>
         <div class="card-tags"><span class="chip">AIAG-VDA</span><span class="chip">ISO 11607</span><span class="chip">openpyxl</span></div>
         <span class="card-link">View repo →</span>
       </a>
@@ -476,7 +476,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offse
     // SOP AI review → document with scanning line
     'sop-review-tool':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(130,18)"><rect width="140" height="84" rx="5" fill="#0f1f3d" stroke="#8b5cf6" stroke-width="1.3" opacity="0.7"/>'+[0,1,2,3].map(i=>`<rect x="16" y="${14+i*16}" width="${108-i*12}" height="4" rx="2" fill="#3a3a55"/>`).join('')+'<rect x="0" y="0" width="140" height="3" fill="#00d4aa" class="th-sweepy" opacity="0.9"/></g>'+lbl(20,'#8b5cf6','AI Review · 21 CFR 820'),
     // pFMEA generator → spreadsheet cells filling
-    'pfmea-template':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(70,22)">'+Array.from({length:24},(_,i)=>{const c=i%6,r=(i-c)/6;return `<rect x="${c*42}" y="${r*22}" width="40" height="20" fill="#8b5cf6" class="th-pulse" style="animation-delay:${(i%6)*0.25+r*0.15}s" opacity="0.5"/>`}).join('')+'</g>'+lbl(20,'#8b5cf6','AIAG-VDA pFMEA · openpyxl'),
+    'foremode':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(70,22)">'+Array.from({length:24},(_,i)=>{const c=i%6,r=(i-c)/6;return `<rect x="${c*42}" y="${r*22}" width="40" height="20" fill="#8b5cf6" class="th-pulse" style="animation-delay:${(i%6)*0.25+r*0.15}s" opacity="0.5"/>`}).join('')+'</g>'+lbl(20,'#8b5cf6','AIAG-VDA pFMEA · openpyxl'),
     // Gauge R&R → dial + sweeping needle
     'grr-analysis-tool':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(200,86)"><path d="M-58 0 A58 58 0 0 1 58 0" fill="none" stroke="#8b5cf6" stroke-width="3" opacity="0.6"/>'+[-42,-21,0,21,42].map(a=>`<line x1="0" y1="-50" x2="0" y2="-58" stroke="#8b5cf6" stroke-width="2" transform="rotate(${a})" opacity="0.6"/>`).join('')+'<line x1="0" y1="6" x2="0" y2="-48" stroke="#00d4aa" stroke-width="3" class="th-needle" stroke-linecap="round"/><circle r="5" fill="#00d4aa"/></g>'+lbl(20,'#8b5cf6','Gauge R&amp;R · MSA-4'),
     // Transfer readiness dashboard → growing bars
