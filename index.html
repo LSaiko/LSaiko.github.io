@@ -4,28 +4,28 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>LSaiko — Medical AI & Regulatory Quality Engineering</title>
-<meta name="description" content="Portfolio of LSaiko: medical imaging AI, FDA/IEC-compliant SaMD validation tooling, manufacturing quality engineering, and public-health surveillance. 27 open-source projects." />
+<meta name="description" content="Portfolio of LSaiko: medical imaging AI, FDA/IEC-compliant SaMD validation tooling, QA test automation, and public-health surveillance. 31 open-source projects." />
 <meta name="author" content="LSaiko" />
-<meta name="keywords" content="medical AI, deep learning, chest X-ray, melanoma classifier, Grad-CAM, SaMD validation, FDA 21 CFR 820, ISO 13485, IEC 62304, pFMEA, disease surveillance, CDC NNDSS, portfolio" />
-<meta name="theme-color" content="#0a1628" />
+<meta name="keywords" content="medical AI, deep learning, chest X-ray, melanoma classifier, Grad-CAM, SaMD validation, FDA 21 CFR 820, ISO 13485, IEC 62304, 21 CFR Part 11, pFMEA, QA automation, Selenium, disease surveillance, CDC NNDSS, portfolio" />
+<meta name="theme-color" content="#eef1f4" />
 <link rel="canonical" href="https://lsaiko.github.io/" />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 
 <!-- Open Graph -->
 <meta property="og:title" content="LSaiko — Medical AI & Regulatory Quality" />
-<meta property="og:description" content="Medical imaging deep learning, FDA/ISO compliance tooling, and real-time disease surveillance — 27 open-source projects in one place." />
+<meta property="og:description" content="Medical imaging deep learning, FDA/ISO compliance tooling, QA automation, and real-time disease surveillance — 31 open-source projects in one place." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://lsaiko.github.io/" />
 <meta property="og:site_name" content="LSaiko" />
 <meta property="og:image" content="https://lsaiko.github.io/assets/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="LSaiko portfolio — Medical AI that ships with the paperwork to prove it. 27 projects, 11 imaging models, 5 quality tools, 22 diseases tracked." />
+<meta property="og:image:alt" content="LSaiko portfolio — Medical AI that ships with the paperwork to prove it. 31 projects, 11 imaging models, 9 regulatory tools, 5 QA frameworks." />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="LSaiko — Medical AI & Regulatory Quality" />
-<meta name="twitter:description" content="Clinical imaging AI with explainability, FDA/ISO validation tooling, and live CDC disease surveillance — 27 open-source projects." />
+<meta name="twitter:description" content="Clinical imaging AI with explainability, FDA/ISO validation tooling, QA automation, and live CDC disease surveillance — 31 open-source projects." />
 <meta name="twitter:image" content="https://lsaiko.github.io/assets/og-image.png" />
 
 <!-- Structured data -->
@@ -37,641 +37,404 @@
   "url": "https://lsaiko.github.io/",
   "sameAs": ["https://github.com/LSaiko"],
   "jobTitle": "Medical AI & Regulatory Quality Engineer",
-  "knowsAbout": ["Medical Imaging AI","Deep Learning","FDA 21 CFR 820","ISO 13485","IEC 62304","Software as a Medical Device","Public Health Surveillance"]
+  "knowsAbout": ["Medical Imaging AI","Deep Learning","FDA 21 CFR 820","ISO 13485","IEC 62304","21 CFR Part 11","Software as a Medical Device","QA Test Automation","Public Health Surveillance"]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --navy:#0a1628; --navy-light:#0f1f3d; --navy-2:#0c1a30; --border:#1e3a5f;
-  --teal:#00d4aa; --teal-dim:rgba(0,212,170,.12);
-  --violet:#8b5cf6; --violet-dim:rgba(139,92,246,.12);
-  --amber:#f59e0b; --rose:#f43f5e; --success:#22c55e;
-  --muted:#64748b; --text:#e2e8f0; --text-dim:#94a3b8;
+  --paper:#eef1f4; --card:#ffffff; --card-raised:#ffffff;
+  --ink:#141a22; --ink-soft:#4c5866; --ink-faint:#8994a1;
+  --line:#ccd3da; --line-soft:#dde2e7;
+  --blue:#1d4e89; --blue-soft:#e5edf6;
+  --red:#a6362b; --red-soft:#f6e6e4;
+  --green:#3f6b4e; --green-soft:#e6efe8;
+  --grid-line: rgba(20,26,34,0.05);
+  --shadow: 0 1px 2px rgba(20,26,34,0.06), 0 6px 16px -8px rgba(20,26,34,0.12);
 }
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#12161b; --card:#1a2028; --card-raised:#1e2530;
+    --ink:#e9edf1; --ink-soft:#a6b0bb; --ink-faint:#6b7580;
+    --line:#333c46; --line-soft:#262e37;
+    --blue:#7fa8d9; --blue-soft:#1f2c3d;
+    --red:#e08c80; --red-soft:#3a2320;
+    --green:#8bc79c; --green-soft:#20302a;
+    --grid-line: rgba(255,255,255,0.04);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 6px 20px -8px rgba(0,0,0,0.5);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#12161b; --card:#1a2028; --card-raised:#1e2530;
+  --ink:#e9edf1; --ink-soft:#a6b0bb; --ink-faint:#6b7580;
+  --line:#333c46; --line-soft:#262e37;
+  --blue:#7fa8d9; --blue-soft:#1f2c3d;
+  --red:#e08c80; --red-soft:#3a2320;
+  --green:#8bc79c; --green-soft:#20302a;
+  --grid-line: rgba(255,255,255,0.04);
+  --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 6px 20px -8px rgba(0,0,0,0.5);
+}
+*,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--navy);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.6;overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',-apple-system,sans-serif;line-height:1.6;margin:0;padding:0 20px}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;margin:0;text-wrap:balance;color:var(--ink)}
+code,.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
+a{color:inherit}
+.tabular{font-variant-numeric:tabular-nums}
+.skip-link{position:absolute;left:-999px;top:0;z-index:200;background:var(--blue);color:#fff;padding:.7rem 1.2rem;border-radius:0 0 6px 0;font-weight:600;font-size:.85rem;text-decoration:none}
+.skip-link:focus{left:0}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
 
-/* aurora background */
-.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.aurora::before,.aurora::after{content:"";position:absolute;width:60vw;height:60vw;border-radius:50%;filter:blur(120px);opacity:.18}
-.aurora::before{background:var(--teal);top:-20%;left:-10%;animation:float1 18s ease-in-out infinite}
-.aurora::after{background:var(--violet);bottom:-25%;right:-10%;animation:float2 22s ease-in-out infinite}
-@keyframes float1{0%,100%{transform:translate(0,0)}50%{transform:translate(8%,12%)}}
-@keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-8%,-10%)}}
-
-/* nav */
-nav{position:sticky;top:0;z-index:100;background:rgba(10,22,40,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:.85rem 2rem;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
-.brand-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--teal-dim),var(--violet-dim));border:1px solid rgba(0,212,170,.3);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--teal);font-size:1rem}
-.brand-name{font-size:1.05rem;font-weight:700;letter-spacing:-.02em}
-.brand-sub{font-size:.7rem;color:var(--muted);display:block}
-.nav-links{display:flex;gap:1.5rem;align-items:center}
-.nav-links a{color:var(--text-dim);text-decoration:none;font-size:.85rem;font-weight:500;transition:color .2s}
-.nav-links a:hover{color:var(--teal)}
-.nav-gh{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--border);border-radius:9px;padding:.45rem .9rem;color:var(--text)!important;font-weight:600}
-.nav-gh:hover{border-color:var(--teal)}
-@media(max-width:760px){.nav-links a:not(.nav-gh){display:none}}
+/* doc control bar */
+.docbar{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 0}
+.docbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-mark{width:30px;height:30px;border:1.5px solid var(--blue);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono';font-weight:600;font-size:12px;color:var(--blue)}
+.brand-name{font-family:'IBM Plex Serif';font-weight:600;font-size:16px;color:var(--ink)}
+.doc-meta{font-family:'IBM Plex Mono';font-size:10.5px;letter-spacing:.04em;color:var(--ink-faint);text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap}
+.doc-meta span b{color:var(--ink-soft);font-weight:600}
+.docbar-links{display:flex;align-items:center;gap:18px}
+.docbar-links a{font-size:13px;font-weight:500;text-decoration:none;color:var(--ink-soft)}
+.docbar-links a:hover{color:var(--blue)}
+.docbar-gh{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:4px;padding:6px 12px;color:var(--ink)!important;font-weight:500}
+.docbar-gh:hover{border-color:var(--blue);color:var(--blue)!important}
+@media(max-width:760px){.doc-meta{display:none}.docbar-links a:not(.docbar-gh){display:none}}
 
 /* hero */
-.hero{max-width:980px;margin:0 auto;padding:6.5rem 2rem 4rem;text-align:center}
-.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:var(--teal-dim);border:1px solid rgba(0,212,170,.25);border-radius:9999px;padding:.35rem 1rem;font-size:.76rem;color:var(--teal);font-weight:600;margin-bottom:1.8rem;letter-spacing:.04em;text-transform:uppercase}
-.pulse{width:7px;height:7px;border-radius:50%;background:var(--teal);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(0,212,170,.5)}50%{opacity:.5;box-shadow:0 0 0 6px rgba(0,212,170,0)}}
-h1{font-size:clamp(2.3rem,5.5vw,4rem);font-weight:800;letter-spacing:-.03em;line-height:1.08;margin-bottom:1.4rem}
-.grad{background:linear-gradient(120deg,var(--teal),var(--violet));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero-sub{font-size:1.18rem;color:var(--text-dim);max-width:660px;margin:0 auto 2.5rem;line-height:1.7}
-.hero-cta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.95rem;padding:.85rem 1.8rem;border-radius:11px;text-decoration:none;transition:transform .15s,opacity .2s,border-color .2s,background .2s}
-.btn:active{transform:translateY(1px)}
-.btn-primary{background:var(--teal);color:var(--navy)}
-.btn-primary:hover{opacity:.9}
-.btn-ghost{border:1px solid var(--border);color:var(--text-dim)}
-.btn-ghost:hover{border-color:var(--teal);color:var(--text)}
+.hero{padding:64px 0 40px;display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start;position:relative}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:32px;padding:40px 0 32px}}
+.eyebrow{font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:16px;height:1px;background:var(--blue)}
+h1.title{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.12;letter-spacing:-.01em}
+.hero-sub{font-size:1.08rem;color:var(--ink-soft);max-width:52ch;margin:20px 0 28px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:.92rem;padding:11px 20px;border-radius:4px;text-decoration:none;border:1px solid transparent;transition:opacity .15s,border-color .15s}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{opacity:.88}
+.btn-ghost{border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
 
-/* stat strip */
-.strip{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:rgba(15,31,61,.5);padding:1.8rem 2rem}
-.strip-inner{max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1.5rem;text-align:center}
-.stat-val{font-size:2.1rem;font-weight:800;background:linear-gradient(120deg,var(--teal),var(--violet));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-variant-numeric:tabular-nums}
-.stat-label{font-size:.76rem;color:var(--text-dim);margin-top:.15rem}
-.live-status{max-width:980px;margin:1.2rem auto 0;text-align:center;font-size:.74rem;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:.45rem}
-.live-status .dot-live{width:7px;height:7px;border-radius:50%;background:var(--muted)}
-.live-status.ok .dot-live{background:var(--success);animation:pulse 2s infinite}
-.live-status.err .dot-live{background:var(--amber)}
-.card-meta{display:flex;align-items:center;gap:.9rem;margin-top:.75rem;font-size:.72rem;color:var(--muted);min-height:1rem}
-.card-meta span{display:inline-flex;align-items:center;gap:.3rem}
-.card-meta svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.8}
-.card-meta .star-on{color:var(--amber)}
+/* doc block + stamp */
+.docblock{background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.docblock-head{background:var(--blue-soft);border-bottom:1px solid var(--line);padding:10px 18px;font-family:'IBM Plex Mono';font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:600}
+.docblock-rows{padding:4px 0}
+.docrow{display:flex;justify-content:space-between;gap:12px;padding:11px 18px;border-bottom:1px solid var(--line-soft);font-size:13px}
+.docrow:last-child{border-bottom:none}
+.docrow dt{color:var(--ink-faint);font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.03em;text-transform:uppercase}
+.docrow dd{margin:0;font-weight:500;font-family:'IBM Plex Mono';color:var(--ink)}
+.stamp{position:absolute;top:14px;right:-38px;transform:rotate(9deg);border:2.5px solid var(--red);color:var(--red);font-family:'IBM Plex Mono';font-weight:600;font-size:11px;letter-spacing:.1em;padding:5px 44px;border-radius:3px;opacity:.85;animation:stampIn .5s cubic-bezier(.2,1.6,.4,1) .3s both}
+@keyframes stampIn{from{opacity:0;transform:rotate(9deg) scale(1.7)}to{opacity:.85;transform:rotate(9deg) scale(1)}}
+@media(prefers-reduced-motion:reduce){.stamp{animation:none}}
+
+/* stats strip */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin-top:8px}
+.stats-inner{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px}
+.stat{text-align:left}
+.stat-val{font-family:'IBM Plex Mono';font-size:1.7rem;font-weight:600;color:var(--ink)}
+.stat-label{font-size:11.5px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.05em;margin-top:2px;font-family:'IBM Plex Mono'}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--ink-faint);display:inline-block;margin-right:6px}
+.live-dot.ok{background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.live-note{font-family:'IBM Plex Mono';font-size:10.5px;color:var(--ink-faint);margin-top:14px;text-transform:uppercase;letter-spacing:.04em}
 
 /* sections */
-section{max-width:1080px;margin:0 auto;padding:4.5rem 2rem}
-.sec-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);margin-bottom:.7rem}
-h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;letter-spacing:-.02em;margin-bottom:.8rem}
-.sec-sub{color:var(--text-dim);font-size:1.02rem;max-width:640px;margin-bottom:2.5rem;line-height:1.7}
-
-/* project group */
-.group{margin-bottom:3.5rem}
-.group-head{display:flex;align-items:center;gap:.7rem;margin-bottom:1.4rem}
-.group-icon{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.group-icon svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
-.group-title{font-size:1.15rem;font-weight:700}
-.group-count{font-size:.74rem;color:var(--muted);font-weight:500}
-.ic-imaging{background:var(--teal-dim);border:1px solid rgba(0,212,170,.25);color:var(--teal)}
-.ic-quality{background:var(--violet-dim);border:1px solid rgba(139,92,246,.25);color:var(--violet)}
-.ic-health{background:rgba(244,63,94,.1);border:1px solid rgba(244,63,94,.25);color:var(--rose)}
-.ic-tools{background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.25);color:var(--amber)}
-
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem}
-.card{position:relative;background:var(--navy-light);border:1px solid var(--border);border-radius:15px;padding:1.4rem;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .18s,border-color .18s,box-shadow .18s;overflow:hidden}
-.card::after{content:"";position:absolute;inset:0;border-radius:15px;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(0,212,170,.06),transparent 40%);opacity:0;transition:opacity .3s}
-.card:hover{transform:translateY(-3px);border-color:rgba(0,212,170,.4);box-shadow:0 12px 30px -12px rgba(0,0,0,.5)}
-.card:hover::after{opacity:1}
-.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:.7rem}
-.card-name{font-size:1rem;font-weight:700;letter-spacing:-.01em}
-.lang{font-size:.68rem;font-weight:600;color:var(--text-dim);display:inline-flex;align-items:center;gap:.35rem}
-.lang .dot{width:8px;height:8px;border-radius:50%}
-.dot-py{background:#3b82f6}.dot-html{background:#e34c26}
-.card-desc{font-size:.85rem;color:var(--text-dim);line-height:1.6;flex:1}
-.card-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
-.chip{font-size:.66rem;font-weight:600;padding:.2rem .55rem;border-radius:6px;background:rgba(30,58,95,.6);color:var(--text-dim);border:1px solid var(--border)}
-.card-link{margin-top:.9rem;font-size:.78rem;font-weight:600;color:var(--teal);display:inline-flex;align-items:center;gap:.35rem}
+section{padding:56px 0}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-num{font-family:'IBM Plex Mono';font-size:13px;color:var(--blue);font-weight:600;border:1px solid var(--blue);border-radius:3px;padding:2px 7px;flex-shrink:0}
+.sec-title{font-size:1.5rem}
+.sec-sub{color:var(--ink-soft);font-size:.95rem;max-width:64ch;margin:10px 0 30px}
 
 /* featured */
-.featured{display:grid;grid-template-columns:1.3fr 1fr;gap:1.2rem;margin-bottom:1.1rem}
-@media(max-width:780px){.featured{grid-template-columns:1fr}}
-.feat-card{background:linear-gradient(150deg,var(--navy-light),var(--navy-2));border:1px solid var(--border);border-radius:18px;padding:1.8rem;text-decoration:none;color:inherit;transition:border-color .2s,transform .18s}
-.feat-card:hover{border-color:rgba(0,212,170,.4);transform:translateY(-2px)}
-.feat-badge{display:inline-flex;align-items:center;gap:.4rem;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--teal);margin-bottom:.8rem}
-.feat-title{font-size:1.4rem;font-weight:800;margin-bottom:.5rem;letter-spacing:-.02em}
-.feat-desc{font-size:.9rem;color:var(--text-dim);line-height:1.65;margin-bottom:1rem}
+.featured-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:780px){.featured-grid{grid-template-columns:1fr}}
+.feat-card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:border-color .15s,transform .15s;display:flex;flex-direction:column}
+.feat-card:hover{border-color:var(--blue);transform:translateY(-2px)}
+.feat-tag{font-family:'IBM Plex Mono';font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:10px;font-weight:600}
+.feat-title{font-family:'IBM Plex Mono';font-size:1.15rem;font-weight:600;margin-bottom:10px}
+.feat-desc{font-size:.92rem;color:var(--ink-soft);flex:1;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:'IBM Plex Mono';font-size:10.5px;padding:3px 8px;border-radius:3px;background:var(--paper);border:1px solid var(--line);color:var(--ink-soft)}
 
-/* about / disclaimer */
-.about{background:rgba(15,31,61,.4);border:1px solid var(--border);border-radius:18px;padding:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
-.about h3{font-size:.95rem;font-weight:700;margin-bottom:.5rem;color:var(--teal)}
-.about p{font-size:.86rem;color:var(--text-dim);line-height:1.65}
-.note{margin-top:2rem;font-size:.8rem;color:var(--muted);background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.2);border-radius:10px;padding:1rem 1.2rem;line-height:1.6}
+/* record cards grid */
+.group-wrap{position:relative;background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);background-size:32px 32px;border:1px solid var(--line-soft);border-radius:8px;padding:22px}
+.records{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.rec{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 18px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;transition:border-color .15s,box-shadow .15s}
+.rec:hover{border-color:var(--blue);box-shadow:var(--shadow)}
+.rec-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.rec-name{font-family:'IBM Plex Mono';font-weight:600;font-size:.88rem}
+.lang-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.dot-py{background:#3b7dd8}.dot-ts{background:#3178c6}.dot-html{background:#e0623a}
+.rec-desc{font-size:.83rem;color:var(--ink-soft);line-height:1.55;flex:1}
+.rec-tags{display:flex;flex-wrap:wrap;gap:5px}
+.rec-tag{font-family:'IBM Plex Mono';font-size:9.5px;padding:2px 6px;border-radius:3px;background:var(--paper);border:1px solid var(--line-soft);color:var(--ink-faint)}
+.rec-foot{display:flex;align-items:center;justify-content:space-between;font-family:'IBM Plex Mono';font-size:10.5px;color:var(--ink-faint);border-top:1px solid var(--line-soft);padding-top:8px;margin-top:2px}
+.rec-link{color:var(--blue);font-weight:500}
 
-footer{border-top:1px solid var(--border);padding:2.5rem 2rem;text-align:center}
-footer p{font-size:.82rem;color:var(--muted)}
-footer a{color:var(--teal);text-decoration:none}
-footer a:hover{text-decoration:underline}
+/* about / spec sheet */
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+@media(max-width:700px){.spec-grid{grid-template-columns:1fr}}
+.spec-cell{background:var(--card);padding:24px}
+.spec-id{font-family:'IBM Plex Mono';font-size:10.5px;color:var(--blue);letter-spacing:.06em;margin-bottom:8px}
+.spec-cell h3{font-size:1.05rem;margin-bottom:8px}
+.spec-cell p{font-size:.88rem;color:var(--ink-soft);margin:0}
 
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+/* footer */
+footer{border-top:1px solid var(--line);padding:36px 0 44px;margin-top:20px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:22px}
+.foot-brand{font-family:'IBM Plex Serif';font-weight:600;font-size:1rem}
+.foot-links a{font-size:.85rem;color:var(--ink-soft);text-decoration:none;margin-left:18px}
+.foot-links a:hover{color:var(--blue)}
+.disclaimer{font-size:.78rem;color:var(--ink-faint);border-top:1px dashed var(--line);padding-top:16px;line-height:1.6}
+.controlled{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);text-align:center;margin-top:18px}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
 .reveal.in{opacity:1;transform:none}
-
-/* card thumbnails */
-.card-thumb{display:block;width:calc(100% + 2.8rem);margin:-1.4rem -1.4rem 1rem;border-bottom:1px solid var(--border);border-radius:15px 15px 0 0;overflow:hidden}
-.card-thumb svg{display:block;width:100%;height:84px}
-.feat-card .card-thumb{width:calc(100% + 3.6rem);margin:-1.8rem -1.8rem 1.3rem;border-radius:18px 18px 0 0}
-.feat-card .card-thumb svg{height:120px}
-.thumb-label{font-family:monospace;font-size:12px;letter-spacing:.5px}
-/* thumbnail animations (disabled under prefers-reduced-motion via global rule) */
-@keyframes thPulse{0%,100%{opacity:.22}50%{opacity:.8}}
-@keyframes thSweepX{0%{transform:translateX(-70px)}100%{transform:translateX(430px)}}
-@keyframes thSweepY{0%{transform:translateY(-10px)}100%{transform:translateY(86px)}}
-@keyframes thDraw{to{stroke-dashoffset:0}}
-@keyframes thGrow{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
-@keyframes thBlink{0%,49%{opacity:1}50%,100%{opacity:.12}}
-@keyframes thNeedle{0%,100%{transform:rotate(-42deg)}50%{transform:rotate(42deg)}}
-@keyframes thTrack{0%{transform:translateX(0)}100%{transform:translateX(210px)}}
-@keyframes thWord{0%,16%{opacity:1}26%,100%{opacity:0}}
-@keyframes thFlow{0%{stroke-dashoffset:60}100%{stroke-dashoffset:0}}
-.th-pulse{animation:thPulse 2.4s ease-in-out infinite}
-.th-sweepx{animation:thSweepX 3s linear infinite}
-.th-sweepy{animation:thSweepY 2.8s ease-in-out infinite}
-.th-draw{stroke-dasharray:7 5;animation:thDraw 5s linear infinite}
-.th-grow{transform-box:fill-box;transform-origin:bottom;animation:thGrow 2.6s ease-in-out infinite}
-.th-blink{animation:thBlink 1.1s steps(1) infinite}
-.th-needle{transform-box:fill-box;transform-origin:bottom center;animation:thNeedle 3.4s ease-in-out infinite}
-.th-track{animation:thTrack 3.2s ease-in-out infinite alternate}
-.th-word{opacity:0;animation:thWord 4.4s linear infinite}
-.th-flow{stroke-dasharray:6 6;animation:thFlow 1s linear infinite}
-
-/* accessibility */
-.skip-link{position:absolute;left:-999px;top:0;z-index:200;background:var(--teal);color:var(--navy);padding:.7rem 1.2rem;border-radius:0 0 10px 0;font-weight:700;font-size:.85rem}
-.skip-link:focus{left:0}
-a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
-.card:focus-visible,.feat-card:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
-  .aurora::before,.aurora::after{animation:none}
 }
-@media(max-width:600px){nav{padding:.7rem 1rem}.hero{padding:4rem 1.2rem 3rem}section{padding:3rem 1.2rem}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="aurora" aria-hidden="true"></div>
 
-<nav aria-label="Primary">
-  <a class="brand" href="#top" aria-label="LSaiko — home">
-    <div class="brand-mark">LS</div>
-    <div>
+<div class="wrap">
+
+<div class="docbar">
+  <div class="docbar-inner">
+    <a class="brand" href="#top">
+      <div class="brand-mark">LS</div>
       <span class="brand-name">LSaiko</span>
-      <span class="brand-sub">Medical AI · Regulatory Quality</span>
-    </div>
-  </a>
-  <div class="nav-links">
-    <a href="#imaging">Imaging AI</a>
-    <a href="#quality">Quality &amp; Compliance</a>
-    <a href="#health">Public Health</a>
-    <a href="#qa">QA Automation</a>
-    <a class="nav-gh" href="https://github.com/LSaiko" target="_blank" rel="noreferrer">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-      GitHub
     </a>
+    <div class="doc-meta">
+      <span>DOC <b>LS-PORTFOLIO-01</b></span>
+      <span>REV <b id="doc-rev">C</b></span>
+      <span>STATUS <b style="color:var(--green)">RELEASED</b></span>
+    </div>
+    <div class="docbar-links">
+      <a href="#imaging">Imaging</a>
+      <a href="#regulatory">Regulatory</a>
+      <a href="#health">Public health</a>
+      <a href="#qa">QA</a>
+      <a class="docbar-gh" href="https://github.com/LSaiko" target="_blank" rel="noreferrer">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        GitHub
+      </a>
+    </div>
   </div>
-</nav>
+</div>
 
 <main id="main-content">
-<div class="hero" id="top">
-  <div class="hero-badge"><span class="pulse" aria-hidden="true"></span>27 open-source projects · Python &amp; deep learning</div>
-  <h1>Medical AI that ships<br/><span class="grad">with the paperwork to prove it</span></h1>
-  <p class="hero-sub">
-    I build deep-learning systems for clinical imaging and the FDA/ISO validation tooling that gets them
-    audit-ready — from chest X-ray and melanoma classifiers with explainability, to SaMD validation kits,
-    pFMEA generators, and a public CDC disease-surveillance dashboard.
-  </p>
-  <div class="hero-cta">
-    <a class="btn btn-primary" href="#imaging">
-      Explore the work
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
-    <a class="btn btn-ghost" href="https://github.com/LSaiko" target="_blank" rel="noreferrer">View GitHub profile</a>
+<div id="top"></div>
+<div class="hero">
+  <div>
+    <div class="eyebrow">Engineering portfolio</div>
+    <h1 class="title">Medical AI, built the way a<br>regulated device actually ships.</h1>
+    <p class="hero-sub">I design and validate deep-learning systems for clinical imaging, then build the FDA/ISO tooling — traceability matrices, audit trails, CAPA workflows — that gets them through design controls. QA automation and public-health data products round out the stack.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#imaging">Open the portfolio</a>
+      <a class="btn btn-ghost" href="https://github.com/LSaiko" target="_blank" rel="noreferrer">View GitHub profile</a>
+    </div>
+  </div>
+  <div class="docblock">
+    <div class="stamp">ACTIVE</div>
+    <div class="docblock-head">Portfolio record</div>
+    <dl class="docblock-rows">
+      <div class="docrow"><dt>Prepared by</dt><dd>LSaiko</dd></div>
+      <div class="docrow"><dt>Disciplines</dt><dd>4</dd></div>
+      <div class="docrow"><dt>Repos under CM</dt><dd id="doc-repocount">31</dd></div>
+      <div class="docrow"><dt>Primary language</dt><dd id="doc-lang">Python</dd></div>
+      <div class="docrow"><dt>Effective date</dt><dd id="doc-date">—</dd></div>
+    </dl>
   </div>
 </div>
 
-<div class="strip">
-  <div class="strip-inner">
-    <div><div class="stat-val" id="stat-repos">15</div><div class="stat-label">Public repositories</div></div>
-    <div><div class="stat-val">11</div><div class="stat-label">Medical imaging models</div></div>
-    <div><div class="stat-val">5</div><div class="stat-label">FDA / ISO quality tools</div></div>
-    <div><div class="stat-val" id="stat-stars">★</div><div class="stat-label">Total GitHub stars</div></div>
-    <div><div class="stat-val" id="stat-langs">Py</div><div class="stat-label">Primary language</div></div>
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat"><div class="stat-val tabular" id="stat-repos">31</div><div class="stat-label">Repositories</div></div>
+    <div class="stat"><div class="stat-val tabular">11</div><div class="stat-label">Imaging models</div></div>
+    <div class="stat"><div class="stat-val tabular">9</div><div class="stat-label">Regulatory tools</div></div>
+    <div class="stat"><div class="stat-val tabular">5</div><div class="stat-label">QA frameworks</div></div>
+    <div class="stat"><div class="stat-val tabular" id="stat-stars">—</div><div class="stat-label">GitHub stars</div></div>
   </div>
-  <div id="live-status" class="live-status" role="status" aria-live="polite">Loading live data from GitHub…</div>
+  <div class="live-note" id="live-note"><span class="live-dot"></span>Loading live data from GitHub…</div>
 </div>
 
-<!-- FEATURED -->
 <section id="featured">
-  <p class="sec-label">Featured</p>
-  <h2>Two flagship projects</h2>
-  <p class="sec-sub">The clearest expression of the portfolio's two halves — a clinical imaging model with explainability, and a live, public-facing data product.</p>
-  <div class="featured">
+  <div class="sec-head"><span class="sec-title">Featured builds</span></div>
+  <p class="sec-sub">The two projects that best represent the two ends of the portfolio: a clinical model with built-in explainability, and a live public-facing data product.</p>
+  <div class="featured-grid">
     <a class="feat-card reveal" href="https://github.com/LSaiko/thoravis" target="_blank" rel="noreferrer">
-      <div class="feat-badge">● Clinical Imaging AI</div>
+      <div class="feat-tag">Clinical imaging</div>
       <div class="feat-title">thoravis</div>
-      <div class="feat-desc">Multi-label chest X-ray classifier on the 15-class NIH ChestX-ray14 dataset. ViT-B/16 backbone, OpenCV CLAHE preprocessing, and Grad-CAM heatmaps so every prediction comes with a visual explanation a radiologist can sanity-check.</div>
-      <div class="card-tags"><span class="chip">PyTorch</span><span class="chip">HuggingFace</span><span class="chip">ViT-B/16</span><span class="chip">Grad-CAM</span><span class="chip">15 classes</span></div>
+      <p class="feat-desc">Multi-label chest X-ray classifier over the 15-class NIH ChestX-ray14 dataset. ViT-B/16 backbone, CLAHE preprocessing, Grad-CAM heatmaps on every prediction so a radiologist has something to check the model's work against.</p>
+      <div class="tags"><span class="tag">PyTorch</span><span class="tag">ViT-B/16</span><span class="tag">Grad-CAM</span><span class="tag">15 classes</span></div>
     </a>
     <a class="feat-card reveal" href="https://github.com/LSaiko/contagionwatcher" target="_blank" rel="noreferrer">
-      <div class="feat-badge">● Public Health</div>
-      <div class="feat-title">ContagionWatcher</div>
-      <div class="feat-desc">Real-time U.S. disease surveillance dashboard powered by live CDC NNDSS data — 22 notifiable diseases, all 50 states, period filters, trend calculation, and daily AI situation reports. Free, no login.</div>
-      <div class="card-tags"><span class="chip">CDC NNDSS</span><span class="chip">Claude AI</span><span class="chip">Live data</span><span class="chip">No login</span></div>
+      <div class="feat-tag">Public health</div>
+      <div class="feat-title">contagionwatcher</div>
+      <p class="feat-desc">Real-time U.S. disease surveillance dashboard on live CDC NNDSS data — 22 notifiable diseases, all 50 states, trend calculation, and daily AI situation reports. Free, no login required.</p>
+      <div class="tags"><span class="tag">CDC NNDSS</span><span class="tag">Claude AI</span><span class="tag">Live data</span></div>
     </a>
   </div>
 </section>
 
-<!-- IMAGING -->
 <section id="imaging">
-  <div class="group">
-    <div class="group-head">
-      <div class="group-icon ic-imaging"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5a1.5 1.5 0 001.5-1.5V4.5a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 4.5v15a1.5 1.5 0 001.5 1.5z"/></svg></div>
-      <div>
-        <div class="group-title">Medical Imaging, Signals &amp; Deep Learning</div>
-        <div class="group-count">11 projects · clinical imaging &amp; physiological-signal models</div>
-      </div>
-    </div>
-    <div class="cards">
-      <a class="card reveal" href="https://github.com/LSaiko/thoravis" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">thoravis</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Multi-label chest X-ray classifier. ViT-B/16 backbone, CLAHE preprocessing, Grad-CAM heatmaps over the 15-class NIH ChestX-ray14 dataset.</div>
-        <div class="card-tags"><span class="chip">PyTorch</span><span class="chip">ViT</span><span class="chip">Grad-CAM</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/Melanoma-Skin-Classifier" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">Melanoma-Skin-Classifier</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">ResNet-18 melanoma classifier on HAM10000 with Grad-CAM heatmaps, lesion bounding boxes, and per-prediction confidence percentages.</div>
-        <div class="card-tags"><span class="chip">ResNet-18</span><span class="chip">HAM10000</span><span class="chip">XAI</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/xray-gradcam" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">xray-gradcam</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Grad-CAM explainability tooling for chest X-ray pneumonia detection — visualizing the regions driving each model decision.</div>
-        <div class="card-tags"><span class="chip">Grad-CAM</span><span class="chip">Pneumonia</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/polyp_segmentation" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">polyp_segmentation</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">LightUNet experimentation for colonoscopy polyp segmentation — a lightweight architecture for pixel-level detection.</div>
-        <div class="card-tags"><span class="chip">LightUNet</span><span class="chip">Segmentation</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/Reti-ves-seg" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">Reti-ves-seg</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Retinal blood-vessel segmentation on DRIVE. 2-channel CLAHE + Frangi U-Net (F1 0.833 inside FOV), served via a FastAPI overlay endpoint with label-free quality scores. Live project page at lsaiko.github.io/Reti-ves-seg.</div>
-        <div class="card-tags"><span class="chip">U-Net</span><span class="chip">CLAHE+Frangi</span><span class="chip">FastAPI</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/Opti-TracT" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">Opti-TracT</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Real-time laparoscopic surgical instrument detection and tracking using YOLOv8s paired with ByteTracker.</div>
-        <div class="card-tags"><span class="chip">YOLOv8s</span><span class="chip">ByteTrack</span><span class="chip">Real-time</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/Arry-fibulator" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">Arry-fibulator</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Patient-specific ECG arrhythmia detection for pre-hospital monitoring. Calibrate-then-detect anomaly scoring with episode debouncing and rhythm-pattern features (RR sample-entropy, alternation) — 100% per-patient episode detection on MIT-BIH DS1/DS2. Live project page at lsaiko.github.io/Arry-fibulator.</div>
-        <div class="card-tags"><span class="chip">ECG</span><span class="chip">Anomaly detection</span><span class="chip">MIT-BIH</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/Bone-R" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">Bone-R</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Bone-fracture detection, localization, and characterization on X-rays. YOLOv8m trained on a harmonized FracAtlas + GRAZPEDWRI-DX merge, with FracAtlas bounding-box annotations and MURA image-level labels for robustness. Research/educational only — not a medical diagnosis.</div>
-        <div class="card-tags"><span class="chip">YOLOv8m</span><span class="chip">FracAtlas+MURA</span><span class="chip">Detection</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/Reti-dia-grad" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">Reti-dia-grad</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">EfficientNet-B3 diabetic retinopathy grading with Grad-CAM explainability, trained on merged APTOS+EyePACS fundus photos. Live project page at lsaiko.github.io/Reti-dia-grad.</div>
-        <div class="card-tags"><span class="chip">EfficientNet-B3</span><span class="chip">Grad-CAM</span><span class="chip">APTOS+EyePACS</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/MicroCC" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">MicroCC</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">YOLOv8 nucleus-detection pipeline for counting cells in fluorescence microscopy (BBBC039) — 0.979 val mAP@50, count MAE 3.2.</div>
-        <div class="card-tags"><span class="chip">YOLOv8</span><span class="chip">Fluorescence</span><span class="chip">Cell counting</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/NerveUS-Seg" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">NerveUS-Seg</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">U-Net (ResNet34) ultrasound nerve segmentation, with a documented test-time-augmentation and seed-variance experiment log.</div>
-        <div class="card-tags"><span class="chip">U-Net</span><span class="chip">ResNet34</span><span class="chip">TTA</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-    </div>
-  </div>
-
-  <!-- QUALITY -->
-  <div class="group" id="quality">
-    <div class="group-head">
-      <div class="group-icon ic-quality"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
-      <div>
-        <div class="group-title">Regulatory &amp; Quality Engineering</div>
-        <div class="group-count">5 projects · FDA 21 CFR 820 · ISO 13485 · IEC 62304 tooling</div>
-      </div>
-    </div>
-    <div class="cards">
-      <a class="card reveal" href="https://github.com/LSaiko/SaMD-Val-Kit" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">SaMD-Val-Kit</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Generates FDA/IEC-compliant Software-as-a-Medical-Device validation packages: IQ/OQ/PQ protocols, ISO 14971 risk management, IEC 62304 lifecycle, SBOM, and cybersecurity checklists.</div>
-        <div class="card-tags"><span class="chip">IEC 62304</span><span class="chip">ISO 14971</span><span class="chip">IQ/OQ/PQ</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/sop-review-tool" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">sop-review-tool</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">AI-powered 21 CFR 820 SOP compliance reviewer (Claude). Preliminary gap analysis for medical-device QMS documents — human review required to finalize.</div>
-        <div class="card-tags"><span class="chip">21 CFR 820</span><span class="chip">Claude</span><span class="chip">QMS</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/foremode" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">foremode</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">AIAG-VDA 2019 pFMEA generator suite across 3 device scenarios (CNC machining, injection molding, sterile packaging). Python + openpyxl, mapped to ISO 13485 / ISO 11607. Live project page at lsaiko.github.io/foremode.</div>
-        <div class="card-tags"><span class="chip">AIAG-VDA</span><span class="chip">ISO 11607</span><span class="chip">openpyxl</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/grr-analysis-tool" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">grr-analysis-tool</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">AIAG MSA 4th Edition Gauge R&amp;R analysis for manufacturing quality engineering, generating PDF reports for 21 CFR 820.72 compliance.</div>
-        <div class="card-tags"><span class="chip">Gauge R&amp;R</span><span class="chip">MSA</span><span class="chip">PDF report</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/transfer-readiness-dashboard" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">transfer-readiness-dashboard</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">GMP-formatted manufacturing transfer readiness dashboard — 77 SKUs across three categories, tracking 6 weighted quality domains (Validation, Documentation, Gage, Supplier, Training, Regulatory).</div>
-        <div class="card-tags"><span class="chip">GMP</span><span class="chip">Tech transfer</span><span class="chip">Dashboard</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-    </div>
-  </div>
-
-  <!-- HEALTH + TOOLS -->
-  <div class="group" id="health">
-    <div class="group-head">
-      <div class="group-icon ic-health"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg></div>
-      <div>
-        <div class="group-title">Public Health &amp; Utilities</div>
-        <div class="group-count">6 projects · data products, NLP tools, and utilities</div>
-      </div>
-    </div>
-    <div class="cards">
-      <a class="card reveal" href="https://github.com/LSaiko/contagionwatcher" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">contagionwatcher</span><span class="lang"><span class="dot dot-html"></span>HTML</span></div>
-        <div class="card-desc">Real-time U.S. disease surveillance dashboard powered by CDC NNDSS data — 22 notifiable diseases, all 50 states, AI situation reports. Free, no login required.</div>
-        <div class="card-tags"><span class="chip">CDC NNDSS</span><span class="chip">Claude AI</span><span class="chip">Live</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/Webharvest-Pro" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">Webharvest-Pro</span><span class="lang"><span class="dot dot-html"></span>HTML</span></div>
-        <div class="card-desc">A web scraping program built for downstream data analysis workflows.</div>
-        <div class="card-tags"><span class="chip">Scraping</span><span class="chip">Data</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/rsvp-speed-reader" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">rsvp-speed-reader</span><span class="lang"><span class="dot dot-html"></span>HTML</span></div>
-        <div class="card-desc">An RSVP-style speed reading tool that streams text one word at a time to lift reading pace.</div>
-        <div class="card-tags"><span class="chip">RSVP</span><span class="chip">Web</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/NER-ET" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">NER-ET</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Named-entity extraction API — BERT (dslim/bert-base-NER) classifies, a Claude resolver disambiguates borderline spans, served over FastAPI.</div>
-        <div class="card-tags"><span class="chip">BERT</span><span class="chip">FastAPI</span><span class="chip">Claude</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/SentiA-D" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">SentiA-D</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Sentiment analysis pairing a DistilBERT classifier with a Claude synthesizer that resolves low-confidence predictions, served via Streamlit.</div>
-        <div class="card-tags"><span class="chip">DistilBERT</span><span class="chip">Claude</span><span class="chip">Streamlit</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/Zero-Shoty" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">Zero-Shoty</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Zero-shot text classification with BART-MNLI and a Claude label advisor for ambiguous label sets.</div>
-        <div class="card-tags"><span class="chip">BART-MNLI</span><span class="chip">Claude</span><span class="chip">Zero-shot</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-    </div>
-  </div>
-
-  <!-- QA & TEST AUTOMATION -->
-  <div class="group" id="qa">
-    <div class="group-head">
-      <div class="group-icon ic-tools"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L1.5 3l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z"/></svg></div>
-      <div>
-        <div class="group-title">QA &amp; Test Automation</div>
-        <div class="group-count">5 projects · Selenium/pytest frameworks &amp; CI pipelines</div>
-      </div>
-    </div>
-    <div class="cards">
-      <a class="card reveal" href="https://github.com/LSaiko/saucedemo-automation" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">saucedemo-automation</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Selenium WebDriver + pytest UI test suite for saucedemo.com — Page Object Model, explicit waits, Pillow visual regression, GitHub Actions CI matrix.</div>
-        <div class="card-tags"><span class="chip">Selenium</span><span class="chip">pytest</span><span class="chip">Visual regression</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/cross-browser-grid" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">cross-browser-grid</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">One pytest Page Object Model suite run against Chrome, Firefox, and Edge via Selenium Grid on Docker Compose, with GitHub Actions CI.</div>
-        <div class="card-tags"><span class="chip">Selenium Grid</span><span class="chip">Docker Compose</span><span class="chip">Cross-browser</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/demoblaze-ci-framework" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">demoblaze-ci-framework</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Selenium + pytest CI/CD framework for demoblaze.com — parallelized with xdist, Allure reporting, Docker, GitHub Actions.</div>
-        <div class="card-tags"><span class="chip">pytest-xdist</span><span class="chip">Allure</span><span class="chip">CI/CD</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/db-integrity-validation" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">db-integrity-validation</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">API write → Postgres read verification tests, checking data integrity end-to-end with pytest, psycopg, and Docker Compose.</div>
-        <div class="card-tags"><span class="chip">Postgres</span><span class="chip">psycopg</span><span class="chip">Data integrity</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-      <a class="card reveal" href="https://github.com/LSaiko/double-booked" target="_blank" rel="noreferrer">
-        <div class="card-top"><span class="card-name">double-booked</span><span class="lang"><span class="dot dot-py"></span>Python</span></div>
-        <div class="card-desc">Hybrid API + UI test automation for automationintesting.online, combining requests-based API checks with Selenium page objects.</div>
-        <div class="card-tags"><span class="chip">API testing</span><span class="chip">Page objects</span><span class="chip">Hybrid</span></div>
-        <span class="card-link">View repo →</span>
-      </a>
-    </div>
-  </div>
+  <div class="sec-head"><span class="sec-num">01</span><span class="sec-title">Medical imaging, signals &amp; deep learning</span></div>
+  <p class="sec-sub">Classification, segmentation, and tracking across radiology, dermatology, endoscopy, cardiology, and surgery — each paired with explainability rather than a black-box score.</p>
+  <div class="group-wrap"><div class="records" id="records-imaging"></div></div>
 </section>
 
-<!-- ABOUT -->
+<section id="regulatory">
+  <div class="sec-head"><span class="sec-num">02</span><span class="sec-title">Regulatory &amp; quality engineering</span></div>
+  <p class="sec-sub">Tooling that targets the standards real medical-device QMS teams answer to — 21 CFR 820, ISO 13485, ISO 14971, IEC 62304, 21 CFR Part 11 — turning compliance artifacts into generated, repeatable outputs.</p>
+  <div class="group-wrap"><div class="records" id="records-regulatory"></div></div>
+</section>
+
+<section id="health">
+  <div class="sec-head"><span class="sec-num">03</span><span class="sec-title">Public health &amp; utilities</span></div>
+  <p class="sec-sub">Live, source-attributed data products and NLP tooling — built to be free, transparent, and usable without an account.</p>
+  <div class="group-wrap"><div class="records" id="records-health"></div></div>
+</section>
+
+<section id="qa">
+  <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">QA &amp; test automation</span></div>
+  <p class="sec-sub">Selenium and pytest frameworks covering UI, API, cross-browser, and database-integrity testing, each wired into a CI pipeline so every suite runs the same way on every push.</p>
+  <div class="group-wrap"><div class="records" id="records-qa"></div></div>
+</section>
+
 <section id="about">
-  <p class="sec-label">About this work</p>
-  <h2>One engineer, four disciplines</h2>
-  <p class="sec-sub">The portfolio sits at an unusual intersection: the deep-learning skill to build clinical models, the regulatory fluency to validate them, and the test-engineering discipline to keep it all verifiably working.</p>
-  <div class="about">
-    <div>
-      <h3>Clinical Imaging AI</h3>
-      <p>Classification, segmentation, and tracking across radiology, dermatology, endoscopy, and surgery — consistently paired with explainability (Grad-CAM, bounding boxes, confidence scores) rather than black-box outputs.</p>
-    </div>
-    <div>
-      <h3>Regulatory &amp; Quality</h3>
-      <p>Tooling that targets the standards real medical-device teams answer to: FDA 21 CFR 820, ISO 13485, ISO 14971, IEC 62304, AIAG MSA, and AIAG-VDA pFMEA — turning compliance artifacts into generated, repeatable outputs.</p>
-    </div>
-    <div>
-      <h3>Data &amp; Public Health</h3>
-      <p>Live, source-attributed data products — most prominently a CDC-backed disease surveillance dashboard with AI summaries — built to be free, transparent, and usable without an account.</p>
-    </div>
-    <div>
-      <h3>QA &amp; Test Automation</h3>
-      <p>Selenium/pytest frameworks covering UI, API, cross-browser, and database-integrity testing — with CI pipelines (GitHub Actions, Docker, Allure) so every suite runs the same way on every push.</p>
-    </div>
-  </div>
-  <div class="note">
-    <strong>Note on intended use:</strong> these projects are research, educational, and tooling artifacts. The clinical models are not cleared diagnostic devices, and the compliance generators produce preliminary drafts that require qualified human review before any regulatory submission.
+  <div class="sec-head"><span class="sec-title">Four disciplines, one build process</span></div>
+  <p class="sec-sub">The portfolio sits at an unusual intersection: the deep-learning skill to build clinical models, the regulatory fluency to push them through design controls, and the test-engineering discipline to keep all of it verifiably working.</p>
+  <div class="spec-grid">
+    <div class="spec-cell"><div class="spec-id">SPEC 01 · IMAGING</div><h3>Clinical imaging AI</h3><p>Classification, segmentation, and tracking across radiology, dermatology, endoscopy, and surgery — consistently paired with explainability (Grad-CAM, bounding boxes, confidence scores) rather than black-box outputs.</p></div>
+    <div class="spec-cell"><div class="spec-id">SPEC 02 · REGULATORY</div><h3>Regulatory &amp; quality</h3><p>Tooling that targets the standards real medical-device teams answer to: 21 CFR 820, ISO 13485, ISO 14971, IEC 62304, 21 CFR Part 11, AIAG MSA and AIAG-VDA pFMEA.</p></div>
+    <div class="spec-cell"><div class="spec-id">SPEC 03 · PUBLIC HEALTH</div><h3>Data &amp; public health</h3><p>Live, source-attributed data products — most prominently a CDC-backed disease surveillance dashboard with AI summaries — built to be free and usable without an account.</p></div>
+    <div class="spec-cell"><div class="spec-id">SPEC 04 · QA</div><h3>QA &amp; test automation</h3><p>Selenium/pytest frameworks covering UI, API, cross-browser, and database-integrity testing, with CI pipelines so every suite runs the same way on every push.</p></div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div style="max-width:980px;margin:0 auto">
-    <p style="font-size:1rem;font-weight:700;color:var(--text);margin-bottom:.4rem">LSaiko</p>
-    <p>Medical AI &amp; regulatory quality engineering · <a href="https://github.com/LSaiko" target="_blank" rel="noreferrer">github.com/LSaiko</a></p>
-    <p style="margin-top:.6rem">*Standards targeted by the quality tooling include FDA 21 CFR 820, ISO 13485, ISO 14971, IEC 62304, AIAG MSA &amp; AIAG-VDA. Descriptions summarized from public repository metadata.</p>
+  <div class="foot-grid">
+    <div class="foot-brand">LSaiko</div>
+    <div class="foot-links">
+      <a href="https://github.com/LSaiko" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="#imaging">Imaging</a>
+      <a href="#regulatory">Regulatory</a>
+      <a href="#qa">QA</a>
+    </div>
   </div>
+  <p class="disclaimer">These projects are research, educational, and tooling artifacts. Clinical models are not cleared diagnostic devices, and the compliance generators produce preliminary drafts that require qualified human review before any regulatory submission. Descriptions summarized from public repository metadata.</p>
+  <div class="controlled">Controlled copy · uncontrolled if printed</div>
 </footer>
 
+</div>
+
 <script>
-// ── Card thumbnails (accurate, animated per-repo motifs) ───────────────────
-(function(){
-  const lbl=(x,c,t)=>`<text class="thumb-label" x="${x}" y="108" fill="${c}">${t}</text>`;
-  const grid=(c)=>'<g stroke="'+c+'" stroke-width="1" opacity="0.55">'+Array.from({length:9},(_,i)=>`<line x1="${i*50}" y1="0" x2="${i*50}" y2="120"/>`).join('')+Array.from({length:3},(_,i)=>`<line x1="0" y1="${i*36+18}" x2="400" y2="${i*36+18}"/>`).join('')+'</g>';
+document.getElementById('doc-date').textContent = new Date().toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});
 
-  // Each motif reflects what the repo ACTUALLY does.
-  const REPO={
-    // ── Imaging ──
-    // Multi-label chest X-ray WITH Grad-CAM heatmaps
-    'thoravis':()=>'<rect width="400" height="120" fill="#0b1c33"/>'+grid('#1e3a5f')+'<g class="th-pulse"><ellipse cx="150" cy="58" rx="66" ry="40" fill="#00d4aa" opacity="0.16"/><ellipse cx="150" cy="58" rx="38" ry="23" fill="#f59e0b" opacity="0.45"/><ellipse cx="150" cy="58" rx="15" ry="10" fill="#ef4444" opacity="0.7"/></g><rect x="248" y="26" width="118" height="56" rx="6" fill="none" stroke="#00d4aa" stroke-width="1.5" opacity="0.55"/>'+lbl(20,'#00d4aa','Grad-CAM · ViT-B/16'),
-    // ResNet melanoma WITH Grad-CAM + bounding box
-    'melanoma-skin-classifier':()=>'<rect width="400" height="120" fill="#2a1a14"/><ellipse cx="200" cy="56" rx="150" ry="46" fill="#d8a878" opacity="0.18"/><ellipse cx="150" cy="54" rx="34" ry="26" fill="#4a2e22"/><ellipse cx="150" cy="54" rx="20" ry="15" class="th-pulse" fill="#ef4444" opacity="0.55"/><rect x="110" y="26" width="80" height="56" rx="3" fill="none" stroke="#22c55e" stroke-width="2" class="th-draw"/>'+lbl(20,'#f59e0b','ResNet-18 · Grad-CAM · BBox'),
-    // Grad-CAM pneumonia
-    'xray-gradcam':()=>'<rect width="400" height="120" fill="#0b1c33"/>'+grid('#1e3a5f')+'<g class="th-pulse"><ellipse cx="130" cy="60" rx="34" ry="40" fill="#f59e0b" opacity="0.4"/><ellipse cx="210" cy="60" rx="34" ry="40" fill="#ef4444" opacity="0.5"/></g>'+lbl(20,'#00d4aa','Grad-CAM · Pneumonia'),
-    // Retinal vessel segmentation — fundus + branching vessels overlay
-    'reti-ves-seg':()=>'<rect width="400" height="120" fill="#1a0a0a"/><circle cx="200" cy="60" r="52" fill="#3a1410" opacity="0.85"/><circle cx="168" cy="58" r="9" fill="#f5b942" opacity="0.7"/><g fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" class="th-draw"><path d="M168 58 Q150 40 120 30"/><path d="M168 58 Q150 78 122 96"/><path d="M168 58 Q210 46 250 34"/><path d="M168 58 Q214 64 256 86"/><path d="M168 58 Q188 56 232 52"/></g><g fill="none" stroke="#ef4444" stroke-width="1" stroke-linecap="round" opacity="0.6"><path d="M120 30 Q108 26 96 30"/><path d="M250 34 Q262 30 274 36"/><path d="M256 86 Q268 92 278 90"/></g>'+lbl(20,'#ef4444','CLAHE+Frangi · U-Net'),
-    // LightUNet segmentation — NO Grad-CAM, show animated contour mask
-    'polyp_segmentation':()=>'<rect width="400" height="120" fill="#10130b"/><circle cx="200" cy="60" r="58" fill="#1a2410" opacity="0.7"/><path d="M170 64 C168 40 198 32 214 44 C236 40 244 70 224 82 C214 96 178 92 172 76 Z" fill="#84cc16" opacity="0.12" stroke="#84cc16" stroke-width="2" class="th-draw"/>'+lbl(20,'#84cc16','LightUNet · Segmentation'),
-    // YOLO + ByteTrack — NO Grad-CAM, show moving tracked box
-    'opti-tract':()=>'<rect width="400" height="120" fill="#0c1726"/>'+grid('#1e3a5f')+'<path d="M70 80 L150 50 L230 66" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.6"/><g class="th-track"><rect x="60" y="40" width="52" height="40" rx="3" fill="#38bdf8" opacity="0.1" stroke="#38bdf8" stroke-width="2"/><text class="thumb-label" x="63" y="36" fill="#38bdf8">ID:1 0.94</text></g>'+lbl(20,'#38bdf8','YOLOv8s · ByteTrack'),
+const DATA = {
+  imaging: [
+    {name:'thoravis', href:'https://github.com/LSaiko/thoravis', lang:'py', desc:'Multi-label chest X-ray classifier. ViT-B/16 backbone, CLAHE preprocessing, Grad-CAM heatmaps over the 15-class NIH ChestX-ray14 dataset.', tags:['PyTorch','ViT','Grad-CAM']},
+    {name:'Melanoma-Skin-Classifier', href:'https://github.com/LSaiko/Melanoma-Skin-Classifier', lang:'py', desc:'ResNet-18 melanoma classifier on HAM10000 with Grad-CAM heatmaps, lesion bounding boxes, and per-prediction confidence.', tags:['ResNet-18','HAM10000','XAI']},
+    {name:'xray-gradcam', href:'https://github.com/LSaiko/xray-gradcam', lang:'py', desc:'Grad-CAM explainability tooling for chest X-ray pneumonia detection — visualizing the regions driving each decision.', tags:['Grad-CAM','Pneumonia']},
+    {name:'polyp_segmentation', href:'https://github.com/LSaiko/polyp_segmentation', lang:'py', desc:'LightUNet experimentation for colonoscopy polyp segmentation — a lightweight architecture for pixel-level detection.', tags:['LightUNet','Segmentation']},
+    {name:'Reti-ves-seg', href:'https://github.com/LSaiko/Reti-ves-seg', lang:'py', desc:'Retinal vessel segmentation on DRIVE. 2-channel CLAHE + Frangi U-Net (F1 0.833 inside FOV), served via FastAPI.', tags:['U-Net','CLAHE+Frangi','FastAPI']},
+    {name:'Opti-TracT', href:'https://github.com/LSaiko/Opti-TracT', lang:'py', desc:'Real-time laparoscopic surgical instrument detection and tracking using YOLOv8s paired with ByteTracker.', tags:['YOLOv8s','ByteTrack']},
+    {name:'Arry-fibulator', href:'https://github.com/LSaiko/Arry-fibulator', lang:'py', desc:'Patient-specific ECG arrhythmia detection. Calibrate-then-detect anomaly scoring — 100% per-patient episode detection on MIT-BIH.', tags:['ECG','MIT-BIH']},
+    {name:'Bone-R', href:'https://github.com/LSaiko/Bone-R', lang:'py', desc:'Bone-fracture detection and localization on X-rays. YOLOv8m on a harmonized FracAtlas + GRAZPEDWRI-DX + MURA merge.', tags:['YOLOv8m','Detection']},
+    {name:'Reti-dia-grad', href:'https://github.com/LSaiko/Reti-dia-grad', lang:'py', desc:'EfficientNet-B3 diabetic retinopathy grading with Grad-CAM explainability, trained on merged APTOS+EyePACS fundus photos.', tags:['EfficientNet-B3','Grad-CAM']},
+    {name:'MicroCC', href:'https://github.com/LSaiko/MicroCC', lang:'py', desc:'YOLOv8 nucleus-detection pipeline for counting cells in fluorescence microscopy — 0.979 val mAP@50, count MAE 3.2.', tags:['YOLOv8','Microscopy']},
+    {name:'NerveUS-Seg', href:'https://github.com/LSaiko/NerveUS-Seg', lang:'py', desc:'U-Net (ResNet34) ultrasound nerve segmentation, with a documented test-time-augmentation and seed-variance log.', tags:['U-Net','TTA']}
+  ],
+  regulatory: [
+    {name:'SaMD-Val-Kit', href:'https://github.com/LSaiko/SaMD-Val-Kit', lang:'py', desc:'Generates FDA/IEC-compliant SaMD validation packages: IQ/OQ/PQ protocols, ISO 14971 risk management, IEC 62304 lifecycle, SBOM.', tags:['IEC 62304','IQ/OQ/PQ']},
+    {name:'sop-review-tool', href:'https://github.com/LSaiko/sop-review-tool', lang:'py', desc:'AI-powered 21 CFR 820 SOP compliance reviewer. Preliminary gap analysis for medical-device QMS documents.', tags:['21 CFR 820','Claude']},
+    {name:'foremode', href:'https://github.com/LSaiko/foremode', lang:'py', desc:'AIAG-VDA 2019 pFMEA generator suite across 3 device scenarios, mapped to ISO 13485 / ISO 11607.', tags:['AIAG-VDA','openpyxl']},
+    {name:'grr-analysis-tool', href:'https://github.com/LSaiko/grr-analysis-tool', lang:'py', desc:'AIAG MSA 4th Edition Gauge R&R analysis, generating PDF reports for 21 CFR 820.72 compliance.', tags:['Gauge R&R','MSA']},
+    {name:'transfer-readiness-dashboard', href:'https://github.com/LSaiko/transfer-readiness-dashboard', lang:'py', desc:'GMP-formatted manufacturing transfer readiness dashboard — 77 SKUs across 6 weighted quality domains.', tags:['GMP','Dashboard']},
+    {name:'traceability-matrix-dhf', href:'https://github.com/LSaiko/traceability-matrix-dhf', lang:'ts', desc:'DHF traceability matrix for SaMD: requirements → design → verification → validation → ISO 14971 risk controls, three-band link confidence.', tags:['DHF','FastAPI+React']},
+    {name:'ml-samd-validator', href:'https://github.com/LSaiko/ml-samd-validator', lang:'ts', desc:'FDA GMLP + PCCP validation evidence for ML-based SaMD: drift detection, subgroup fairness, PCCP change evaluation.', tags:['GMLP','PCCP']},
+    {name:'part11-audit-trail', href:'https://github.com/LSaiko/part11-audit-trail', lang:'ts', desc:'21 CFR Part 11 audit trail: hash-chained append-only log with Ed25519 e-signatures, built to ALCOA+ principles.', tags:['Part 11','Ed25519']},
+    {name:'capa-tracker', href:'https://github.com/LSaiko/capa-tracker', lang:'ts', desc:'CAPA / nonconformance workflow under 21 CFR 820.100 with confidence-banded root-cause assistance.', tags:['CAPA','820.100']}
+  ],
+  health: [
+    {name:'contagionwatcher', href:'https://github.com/LSaiko/contagionwatcher', lang:'html', desc:'Real-time U.S. disease surveillance dashboard on CDC NNDSS data — 22 diseases, all 50 states, AI situation reports.', tags:['CDC NNDSS','Claude AI']},
+    {name:'Webharvest-Pro', href:'https://github.com/LSaiko/Webharvest-Pro', lang:'html', desc:'A web scraping program built for downstream data analysis workflows.', tags:['Scraping']},
+    {name:'rsvp-speed-reader', href:'https://github.com/LSaiko/rsvp-speed-reader', lang:'html', desc:'An RSVP-style speed reading tool that streams text one word at a time to lift reading pace.', tags:['RSVP','Web']},
+    {name:'NER-ET', href:'https://github.com/LSaiko/NER-ET', lang:'py', desc:'Named-entity extraction API — BERT classifies, a Claude resolver disambiguates borderline spans, served over FastAPI.', tags:['BERT','FastAPI']},
+    {name:'SentiA-D', href:'https://github.com/LSaiko/SentiA-D', lang:'py', desc:'Sentiment analysis pairing a DistilBERT classifier with a Claude synthesizer for low-confidence predictions.', tags:['DistilBERT','Claude']},
+    {name:'Zero-Shoty', href:'https://github.com/LSaiko/Zero-Shoty', lang:'py', desc:'Zero-shot text classification with BART-MNLI and a Claude label advisor for ambiguous label sets.', tags:['BART-MNLI','Zero-shot']}
+  ],
+  qa: [
+    {name:'saucedemo-automation', href:'https://github.com/LSaiko/saucedemo-automation', lang:'py', desc:'Selenium WebDriver + pytest UI test suite — Page Object Model, Pillow visual regression, GitHub Actions CI matrix.', tags:['Selenium','pytest']},
+    {name:'cross-browser-grid', href:'https://github.com/LSaiko/cross-browser-grid', lang:'py', desc:'One pytest POM suite run against Chrome, Firefox, and Edge via Selenium Grid on Docker Compose.', tags:['Selenium Grid','Docker']},
+    {name:'demoblaze-ci-framework', href:'https://github.com/LSaiko/demoblaze-ci-framework', lang:'py', desc:'Selenium + pytest CI/CD framework — parallelized with xdist, Allure reporting, Docker, GitHub Actions.', tags:['pytest-xdist','Allure']},
+    {name:'db-integrity-validation', href:'https://github.com/LSaiko/db-integrity-validation', lang:'py', desc:'API write → Postgres read verification tests, checking data integrity end-to-end with pytest and psycopg.', tags:['Postgres','psycopg']},
+    {name:'double-booked', href:'https://github.com/LSaiko/double-booked', lang:'py', desc:'Hybrid API + UI test automation, combining requests-based API checks with Selenium page objects.', tags:['API testing','Hybrid']}
+  ]
+};
 
-    // Patient-specific ECG arrhythmia detection — steady trace, then flagged irregular run + alarm
-    'arry-fibulator':()=>'<rect width="400" height="120" fill="#0a1622"/>'+grid('#16324f')+'<path d="M0 64 H58 l7 0 5 -22 5 40 5 -26 5 12 H150" fill="none" stroke="#00d4aa" stroke-width="2.2" class="th-draw" style="animation-duration:3s"/><path d="M150 64 l8 0 5 -34 4 50 3 -40 4 34 5 -46 4 54 3 -22 4 14 H252" fill="none" stroke="#ef4444" stroke-width="2.2" opacity="0.95"/><path d="M252 64 H400" fill="none" stroke="#00d4aa" stroke-width="2.2" opacity="0.5"/><rect x="150" y="18" width="102" height="86" rx="5" fill="none" stroke="#ef4444" stroke-width="1.4" opacity="0.6"/><circle cx="258" cy="30" r="5" fill="#ef4444" class="th-blink"/>'+lbl(20,'#00d4aa','Per-patient · Arrhythmia alarm'),
-    // Diabetic retinopathy grading — fundus WITH Grad-CAM heat overlay
-    'reti-dia-grad':()=>'<rect width="400" height="120" fill="#1a0a0a"/><circle cx="150" cy="60" r="52" fill="#3a1410" opacity="0.85"/><g class="th-pulse"><ellipse cx="150" cy="60" rx="30" ry="22" fill="#f59e0b" opacity="0.4"/><ellipse cx="150" cy="60" rx="14" ry="10" fill="#ef4444" opacity="0.65"/></g><rect x="248" y="26" width="118" height="56" rx="6" fill="none" stroke="#00d4aa" stroke-width="1.5" opacity="0.55"/>'+lbl(20,'#ef4444','EfficientNet-B3 · Grad-CAM'),
-    // YOLOv8 nucleus detection — scattered cells with detection boxes
-    'microcc':()=>'<rect width="400" height="120" fill="#08140f"/>'+[[60,30],[110,70],[160,42],[200,88],[240,34],[280,66],[320,48],[95,95],[300,90],[180,20]].map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#22c55e" class="th-pulse" style="animation-delay:${i*0.2}s" opacity="0.75"/>`).join('')+[[60,30],[160,42],[240,34],[320,48]].map(p=>`<rect x="${p[0]-12}" y="${p[1]-12}" width="24" height="24" rx="3" fill="none" stroke="#00d4aa" stroke-width="1.4" opacity="0.7"/>`).join('')+lbl(20,'#22c55e','YOLOv8 · Nucleus Detection'),
+const dotClass = {py:'dot-py', ts:'dot-ts', html:'dot-html'};
+const langLabel = {py:'Python', ts:'TypeScript', html:'HTML'};
 
-    // ── Quality / Regulatory ──
-    // SaMD validation packages → doc stack + sequential checks
-    'samd-val-kit':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(46,26)"><rect width="150" height="68" rx="6" fill="#0f1f3d" stroke="#8b5cf6" stroke-width="1.4" opacity="0.7"/>'+[0,1,2].map(i=>`<rect x="14" y="${13+i*17}" width="78" height="5" rx="2.5" fill="#3a3a55"/><g class="th-pulse" style="animation-delay:${i*0.5}s"><circle cx="126" cy="${15+i*17}" r="6.5" fill="none" stroke="#22c55e" stroke-width="2"/><path d="M122.5 ${15+i*17} l2.5 2.5 4.5 -5" stroke="#22c55e" stroke-width="2" fill="none"/></g>`).join('')+'</g>'+lbl(230,'#8b5cf6','IQ / OQ / PQ · 62304'),
-    // SOP AI review → document with scanning line
-    'sop-review-tool':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(130,18)"><rect width="140" height="84" rx="5" fill="#0f1f3d" stroke="#8b5cf6" stroke-width="1.3" opacity="0.7"/>'+[0,1,2,3].map(i=>`<rect x="16" y="${14+i*16}" width="${108-i*12}" height="4" rx="2" fill="#3a3a55"/>`).join('')+'<rect x="0" y="0" width="140" height="3" fill="#00d4aa" class="th-sweepy" opacity="0.9"/></g>'+lbl(20,'#8b5cf6','AI Review · 21 CFR 820'),
-    // pFMEA generator → spreadsheet cells filling
-    'foremode':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(70,22)">'+Array.from({length:24},(_,i)=>{const c=i%6,r=(i-c)/6;return `<rect x="${c*42}" y="${r*22}" width="40" height="20" fill="#8b5cf6" class="th-pulse" style="animation-delay:${(i%6)*0.25+r*0.15}s" opacity="0.5"/>`}).join('')+'</g>'+lbl(20,'#8b5cf6','AIAG-VDA pFMEA · openpyxl'),
-    // Gauge R&R → dial + sweeping needle
-    'grr-analysis-tool':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(200,86)"><path d="M-58 0 A58 58 0 0 1 58 0" fill="none" stroke="#8b5cf6" stroke-width="3" opacity="0.6"/>'+[-42,-21,0,21,42].map(a=>`<line x1="0" y1="-50" x2="0" y2="-58" stroke="#8b5cf6" stroke-width="2" transform="rotate(${a})" opacity="0.6"/>`).join('')+'<line x1="0" y1="6" x2="0" y2="-48" stroke="#00d4aa" stroke-width="3" class="th-needle" stroke-linecap="round"/><circle r="5" fill="#00d4aa"/></g>'+lbl(20,'#8b5cf6','Gauge R&amp;R · MSA-4'),
-    // Transfer readiness dashboard → growing bars
-    'transfer-readiness-dashboard':()=>'<rect width="400" height="120" fill="#100d1f"/><g transform="translate(60,88)">'+[40,58,30,66,48,72].map((h,i)=>`<rect x="${i*52}" y="${-h}" width="34" height="${h}" rx="3" fill="#8b5cf6" class="th-grow" style="animation-delay:${i*0.2}s" opacity="0.75"/>`).join('')+'</g>'+lbl(20,'#8b5cf6','GMP Readiness · 77 SKUs'),
+for(const group in DATA){
+  const el = document.getElementById('records-'+group);
+  el.innerHTML = DATA[group].map(r => `
+    <a class="rec reveal" href="${r.href}" target="_blank" rel="noreferrer" data-slug="${r.name.toLowerCase()}">
+      <div class="rec-top"><span class="rec-name">${r.name}</span><span class="lang-dot ${dotClass[r.lang]}" title="${langLabel[r.lang]}"></span></div>
+      <div class="rec-desc">${r.desc}</div>
+      <div class="rec-tags">${r.tags.map(t=>`<span class="rec-tag">${t}</span>`).join('')}</div>
+      <div class="rec-foot"><span class="rec-link">Open repo →</span><span class="rec-updated" data-updated></span></div>
+    </a>`).join('');
+}
 
-    // ── Public health / utilities ──
-    // ContagionWatcher → genuinely live feed: animated EKG + blinking LIVE
-    'contagionwatcher':()=>'<rect width="400" height="120" fill="#1a0e16"/><path d="M0 64 H110 l14 -32 16 56 14 -38 12 20 H400" fill="none" stroke="#f43f5e" stroke-width="2.5" stroke-dasharray="600" class="th-draw" style="animation-duration:3s" opacity="0.9"/><circle cx="26" cy="30" r="5" fill="#f43f5e" class="th-blink"/>'+lbl(40,'#f43f5e','LIVE · CDC NNDSS Feed'),
-    // Webharvest → NOT a live feed: crawl/extraction graph with pulsing nodes
-    'webharvest-pro':()=>'<rect width="400" height="120" fill="#1a160b"/><g stroke="#f59e0b" stroke-width="1.2" opacity="0.4"><line x1="80" y1="40" x2="200" y2="30"/><line x1="80" y1="40" x2="180" y2="70"/><line x1="200" y1="30" x2="300" y2="55"/><line x1="180" y1="70" x2="300" y2="55"/><line x1="300" y1="55" x2="340" y2="85"/></g><g fill="#f59e0b">'+[[80,40],[200,30],[180,70],[300,55],[340,85]].map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" class="th-pulse" style="animation-delay:${i*0.4}s"/>`).join('')+'</g>'+lbl(20,'#f59e0b','Web Scraper · Crawl Graph'),
-    // RSVP speed reader → one word flashing at a time
-    'rsvp-speed-reader':()=>'<rect width="400" height="120" fill="#0d1424"/><line x1="200" y1="34" x2="200" y2="44" stroke="#f59e0b" stroke-width="2"/><line x1="200" y1="76" x2="200" y2="86" stroke="#f59e0b" stroke-width="2"/><g text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="26" font-weight="700" fill="#e2e8f0">'+['read','faster','one','word'].map((w,i)=>`<text class="th-word" x="200" y="68" style="animation-delay:${i*1.1}s">${w}</text>`).join('')+'</g>'+lbl(20,'#f59e0b','RSVP · Speed Reading'),
-    // NER-ET → text line with highlighted entity spans
-    'ner-et':()=>'<rect width="400" height="120" fill="#1a160b"/>'+[['Dr. Chen',40,'#38bdf8'],['visited Acme HQ',150,'#8b5cf6'],['on March 4',300,'#f59e0b']].map(([t,x,c])=>`<rect x="${x-6}" y="46" width="${t.length*7.2}" height="22" rx="5" fill="${c}" opacity="0.22" class="th-pulse"/><text x="${x}" y="62" font-family="Segoe UI,sans-serif" font-size="14" fill="${c}">${t}</text>`).join('')+lbl(20,'#f59e0b','BERT · NER · Claude'),
-    // SentiA-D → sentiment gauge with sweeping needle
-    'sentia-d':()=>'<rect width="400" height="120" fill="#1a160b"/><g transform="translate(200,86)"><path d="M-70 0 A70 70 0 0 1 70 0" fill="none" stroke="#ef4444" stroke-width="8" opacity="0.35"/><path d="M-70 0 A70 70 0 0 1 0 -70" fill="none" stroke="#f59e0b" stroke-width="8" opacity="0.5"/><path d="M0 -70 A70 70 0 0 1 70 0" fill="none" stroke="#22c55e" stroke-width="8" opacity="0.55"/><line x1="0" y1="8" x2="0" y2="-56" stroke="#f59e0b" stroke-width="3" class="th-needle" stroke-linecap="round"/><circle r="6" fill="#f59e0b"/></g>'+lbl(20,'#f59e0b','DistilBERT · Sentiment · Claude'),
-    // Zero-shot classification → mystery label being sorted into candidate buckets
-    'zero-shoty':()=>'<rect width="400" height="120" fill="#1a160b"/><rect x="24" y="42" width="60" height="36" rx="6" fill="none" stroke="#f59e0b" stroke-width="2" class="th-draw"/><text x="54" y="66" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="18" fill="#f59e0b">?</text>'+[[160,26,'billing','#38bdf8'],[160,52,'spam','#8b5cf6'],[160,78,'urgent','#22c55e']].map(([x,y,t,c],i)=>`<line x1="86" y1="60" x2="${x-6}" y2="${y+9}" stroke="${c}" stroke-width="1.3" opacity="0.5" class="th-pulse" style="animation-delay:${i*0.3}s"/><rect x="${x}" y="${y}" width="72" height="18" rx="5" fill="${c}" opacity="0.2"/><text x="${x+36}" y="${y+13}" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="11" fill="${c}">${t}</text>`).join('')+lbl(20,'#f59e0b','BART-MNLI · Zero-shot · Claude'),
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.1});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // ── Testing & signals ──
-    // Ultrasound nerve segmentation — fan-beam sweep with mask outline
-    'nerveus-seg':()=>'<rect width="400" height="120" fill="#0a1c1c"/><path d="M200 8 L120 108 A96 96 0 0 0 280 108 Z" fill="#0f2f2f" stroke="#1e3a5f" stroke-width="1" opacity="0.7"/><path d="M200 8 L120 108 A96 96 0 0 0 280 108 Z" fill="none" stroke="#00d4aa" stroke-width="1" opacity="0.35" class="th-sweepy" style="transform-origin:200px 8px"/><ellipse cx="196" cy="70" rx="26" ry="17" fill="#00d4aa" opacity="0.18" stroke="#00d4aa" stroke-width="2" class="th-draw"/>'+lbl(20,'#00d4aa','U-Net · ResNet34 · TTA'),
-
-    // ── QA / test automation ──
-    // Selenium UI suite → browser window with checklist + screenshot camera
-    'saucedemo-automation':()=>'<rect width="400" height="120" fill="#0c1f16"/><rect x="120" y="18" width="220" height="84" rx="6" fill="#0f1f3d" stroke="#22c55e" stroke-width="1.3" opacity="0.7"/><circle cx="132" cy="28" r="3" fill="#ef4444" opacity="0.7"/><circle cx="142" cy="28" r="3" fill="#f59e0b" opacity="0.7"/><circle cx="152" cy="28" r="3" fill="#22c55e" opacity="0.7"/>'+[0,1,2].map(i=>`<g class="th-pulse" style="animation-delay:${i*0.4}s"><circle cx="138" cy="${48+i*18}" r="6" fill="none" stroke="#22c55e" stroke-width="2"/><path d="M134.5 ${48+i*18} l2.5 2.5 4.5 -5" stroke="#22c55e" stroke-width="2" fill="none"/></g><rect x="152" y="${45+i*18}" width="150" height="5" rx="2.5" fill="#3a3a55"/>`).join('')+'<circle cx="60" cy="60" r="20" fill="none" stroke="#f59e0b" stroke-width="2"/><rect x="46" y="52" width="28" height="18" rx="3" fill="none" stroke="#f59e0b" stroke-width="2"/>'+lbl(20,'#22c55e','Selenium · pytest · POM'),
-    // Cross-browser grid → 3 browser dots feeding one shared test script
-    'cross-browser-grid':()=>'<rect width="400" height="120" fill="#0c1f16"/><g stroke="#22c55e" stroke-width="1.3" opacity="0.5"><line x1="90" y1="30" x2="200" y2="60"/><line x1="90" y1="60" x2="200" y2="60"/><line x1="90" y1="90" x2="200" y2="60"/></g><g>'+[['#ef4444',30],['#f59e0b',60],['#38bdf8',90]].map(([c,y],i)=>`<circle cx="90" cy="${y}" r="14" fill="${c}" opacity="0.22" class="th-pulse" style="animation-delay:${i*0.35}s"/><circle cx="90" cy="${y}" r="14" fill="none" stroke="${c}" stroke-width="1.6"/>`).join('')+'</g><rect x="200" y="40" width="150" height="40" rx="6" fill="#0f1f3d" stroke="#22c55e" stroke-width="1.4"/><rect x="214" y="52" width="90" height="5" rx="2.5" fill="#3a3a55"/><rect x="214" y="63" width="60" height="5" rx="2.5" fill="#3a3a55"/>'+lbl(20,'#22c55e','Selenium Grid · Docker'),
-    // CI/CD framework → pipeline stages left to right, parallel lanes, allure report
-    'demoblaze-ci-framework':()=>'<rect width="400" height="120" fill="#0c1f16"/><g stroke="#22c55e" stroke-width="1.6" opacity="0.6"><line x1="60" y1="60" x2="340" y2="60"/></g>'+[60,150,240,330].map((x,i)=>`<g class="th-pulse" style="animation-delay:${i*0.3}s"><circle cx="${x}" cy="60" r="10" fill="#0f1f3d" stroke="#22c55e" stroke-width="2"/><path d="M${x-4} 60 l3 3 5.5 -6" stroke="#22c55e" stroke-width="2" fill="none"/></g>`).join('')+[['clone',60],['test',150],['report',240],['deploy',330]].map(([t,x])=>`<text x="${x}" y="86" text-anchor="middle" font-family="monospace" font-size="10" fill="#94a3b8">${t}</text>`).join('')+lbl(20,'#22c55e','xdist · Allure · CI/CD'),
-    // DB integrity → API box, arrow, DB cylinder, checkmark
-    'db-integrity-validation':()=>'<rect width="400" height="120" fill="#0c1f16"/><rect x="40" y="40" width="90" height="40" rx="6" fill="#0f1f3d" stroke="#38bdf8" stroke-width="1.6"/><text x="85" y="65" text-anchor="middle" font-family="monospace" font-size="12" fill="#38bdf8">API</text><path d="M132 60 H210 M202 52 L212 60 L202 68" fill="none" stroke="#22c55e" stroke-width="2" class="th-draw"/><g transform="translate(260,60)"><ellipse cx="0" cy="-22" rx="34" ry="10" fill="#0f1f3d" stroke="#8b5cf6" stroke-width="1.6"/><path d="M-34 -22 V16 A34 10 0 0 0 34 16 V-22" fill="#0f1f3d" stroke="#8b5cf6" stroke-width="1.6"/><g class="th-pulse"><circle cx="0" cy="0" r="8" fill="none" stroke="#22c55e" stroke-width="2"/><path d="M-4 0 l3 3 5.5 -6" stroke="#22c55e" stroke-width="2" fill="none"/></g></g>'+lbl(20,'#22c55e','pytest · psycopg · Postgres'),
-    // Hybrid API+UI → split card: braces (API) left, browser window (UI) right
-    'double-booked':()=>'<rect width="400" height="120" fill="#0c1f16"/><text x="90" y="72" text-anchor="middle" font-family="monospace" font-weight="700" font-size="44" fill="#38bdf8" opacity="0.85">{ }</text><rect x="200" y="24" width="160" height="72" rx="6" fill="#0f1f3d" stroke="#22c55e" stroke-width="1.4"/><circle cx="212" cy="34" r="2.5" fill="#ef4444" opacity="0.7"/><circle cx="220" cy="34" r="2.5" fill="#f59e0b" opacity="0.7"/><circle cx="228" cy="34" r="2.5" fill="#22c55e" opacity="0.7"/>'+[0,1].map(i=>`<g class="th-pulse" style="animation-delay:${i*0.4}s"><circle cx="216" cy="${52+i*17}" r="5.5" fill="none" stroke="#22c55e" stroke-width="2"/><path d="M213 ${52+i*17} l2 2 4 -4.5" stroke="#22c55e" stroke-width="1.8" fill="none"/></g><rect x="228" y="${49+i*17}" width="118" height="4.5" rx="2" fill="#3a3a55"/>`).join('')+lbl(20,'#22c55e','requests · Selenium · Hybrid')
-  };
-
-  const slugOf=card=>{const m=(card.getAttribute('href')||'').match(/github\.com\/[^/]+\/([^/?#]+)/i);return m?m[1].toLowerCase():null};
-  const generic=()=>'<rect width="400" height="120" fill="#11161f"/><rect x="40" y="24" width="320" height="72" rx="8" fill="#0f1f3d" stroke="#475569" stroke-width="1.1" opacity="0.6"/><text class="thumb-label" x="60" y="56" font-size="13" fill="#94a3b8">&gt;_ open source</text><text x="300" y="64" font-family="monospace" font-size="26" fill="#475569" opacity="0.5">&lt;/&gt;</text>';
-
-  document.querySelectorAll('.card, .feat-card').forEach(card=>{
-    const s=slugOf(card); const build=(s&&REPO[s])||generic;
-    const wrap=document.createElement('div');wrap.className='card-thumb';wrap.setAttribute('aria-hidden','true');
-    wrap.innerHTML='<svg viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">'+build()+'</svg>';
-    card.insertBefore(wrap,card.firstChild);
-  });
-})();
-
-// scroll reveal
-const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-// card spotlight
-document.querySelectorAll('.card').forEach(c=>{
-  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
-});
-
-// ── Live GitHub data ───────────────────────────────────────────────────────
+// live GitHub data
 (function(){
   const USER='LSaiko';
-  const CACHE_KEY='lsaiko_gh_v1', CACHE_TTL=30*60*1000; // 30 min
-  const status=document.getElementById('live-status');
-  const repoFromHref=h=>{const m=h&&h.match(/github\.com\/[^/]+\/([^/?#]+)/i);return m?m[1].toLowerCase():null};
-  const fmt=n=>n>=1000?(n/1000).toFixed(1).replace(/\.0$/,'')+'k':''+n;
-  const ago=d=>{const s=(Date.now()-new Date(d))/1000,u=[[31536000,'y'],[2592000,'mo'],[86400,'d'],[3600,'h'],[60,'m']];for(const[sec,l]of u){if(s>=sec)return Math.floor(s/sec)+l+' ago'}return 'just now'};
-  const starSvg='<svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.5l2.06 4.18 4.61.67-3.34 3.25.79 4.59-4.12-2.17-4.13 2.17.79-4.59L4.8 8.35l4.62-.67z"/></svg>';
-  const clockSvg='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>';
+  const CACHE_KEY='lsaiko_gh_v2', TTL=30*60*1000;
+  const note = document.getElementById('live-note');
+  const ago = d => { const s=(Date.now()-new Date(d))/1000, u=[[31536000,'y'],[2592000,'mo'],[86400,'d'],[3600,'h'],[60,'m']]; for(const [sec,l] of u){ if(s>=sec) return Math.floor(s/sec)+l+' ago'; } return 'just now'; };
+  const fmt = n => n>=1000 ? (n/1000).toFixed(1).replace(/\.0$/,'')+'k' : ''+n;
 
   function apply(repos){
-    const map={};repos.forEach(r=>map[r.name.toLowerCase()]=r);
-    // stat strip
-    const repoStat=document.getElementById('stat-repos');
-    if(repoStat)repoStat.textContent=repos.length;
-    const totalStars=repos.reduce((s,r)=>s+(r.stargazers_count||0),0);
-    const starStat=document.getElementById('stat-stars');
-    if(starStat)starStat.textContent=fmt(totalStars);
-    const langCount={};repos.forEach(r=>{if(r.language)langCount[r.language]=(langCount[r.language]||0)+1});
-    const topLang=Object.entries(langCount).sort((a,b)=>b[1]-a[1])[0];
-    const langStat=document.getElementById('stat-langs');
-    if(langStat&&topLang)langStat.textContent=topLang[0];
-    // per-card meta
-    document.querySelectorAll('.card, .feat-card').forEach(card=>{
-      const slug=repoFromHref(card.getAttribute('href'));
-      const r=slug&&map[slug];
-      if(!r)return;
-      let meta=card.querySelector('.card-meta');
-      if(!meta){meta=document.createElement('div');meta.className='card-meta';card.appendChild(meta)}
-      meta.innerHTML=
-        '<span class="'+(r.stargazers_count>0?'star-on':'')+'">'+starSvg+fmt(r.stargazers_count)+'</span>'+
-        (r.forks_count?'<span>⑂ '+fmt(r.forks_count)+'</span>':'')+
-        '<span>'+clockSvg+'Updated '+ago(r.pushed_at||r.updated_at)+'</span>';
+    const map={}; repos.forEach(r => map[r.name.toLowerCase()] = r);
+    document.getElementById('stat-repos').textContent = repos.length;
+    document.getElementById('doc-repocount').textContent = repos.length;
+    const stars = repos.reduce((s,r)=>s+(r.stargazers_count||0),0);
+    document.getElementById('stat-stars').textContent = fmt(stars);
+    const langCount={}; repos.forEach(r=>{ if(r.language) langCount[r.language]=(langCount[r.language]||0)+1; });
+    const top = Object.entries(langCount).sort((a,b)=>b[1]-a[1])[0];
+    if(top) document.getElementById('doc-lang').textContent = top[0];
+    document.querySelectorAll('.rec[data-slug]').forEach(card=>{
+      const r = map[card.getAttribute('data-slug')];
+      if(!r) return;
+      const el = card.querySelector('[data-updated]');
+      if(el) el.textContent = 'Updated ' + ago(r.pushed_at || r.updated_at);
     });
   }
+  function ok(ts){ note.innerHTML = '<span class="live-dot ok"></span>Live from GitHub · synced '+ago(ts); }
+  function fail(){ note.innerHTML = '<span class="live-dot"></span>Showing static figures — live GitHub data unavailable'; }
 
-  function ok(ts){status.className='live-status ok';status.innerHTML='<span class="dot-live"></span>Live from GitHub · synced '+ago(ts);}
-  function fail(){status.className='live-status err';status.innerHTML='<span class="dot-live"></span>Showing cached figures — live GitHub data unavailable';}
-
-  // serve cache first
-  try{const c=JSON.parse(localStorage.getItem(CACHE_KEY));if(c&&c.repos){apply(c.repos);ok(c.ts);if(Date.now()-c.ts<CACHE_TTL)return;}}catch(e){}
+  try{ const c = JSON.parse(localStorage.getItem(CACHE_KEY)); if(c && c.repos){ apply(c.repos); ok(c.ts); if(Date.now()-c.ts < TTL) return; } }catch(e){}
 
   fetch('https://api.github.com/users/'+USER+'/repos?per_page=100&sort=updated',{headers:{'Accept':'application/vnd.github+json'}})
-    .then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
-    .then(repos=>{
-      if(!Array.isArray(repos))throw new Error('bad payload');
-      repos=repos.filter(r=>!r.fork);
-      apply(repos);ok(Date.now());
-      try{localStorage.setItem(CACHE_KEY,JSON.stringify({ts:Date.now(),repos:repos.map(r=>({name:r.name,stargazers_count:r.stargazers_count,forks_count:r.forks_count,language:r.language,pushed_at:r.pushed_at,updated_at:r.updated_at}))}));}catch(e){}
+    .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(repos => {
+      if(!Array.isArray(repos)) throw new Error('bad payload');
+      repos = repos.filter(r => !r.fork);
+      apply(repos); ok(Date.now());
+      try{ localStorage.setItem(CACHE_KEY, JSON.stringify({ts:Date.now(), repos:repos.map(r=>({name:r.name,stargazers_count:r.stargazers_count,language:r.language,pushed_at:r.pushed_at,updated_at:r.updated_at}))})); }catch(e){}
     })
-    .catch(()=>{if(!status.classList.contains('ok'))fail();});
+    .catch(()=>{ if(!note.innerHTML.includes('Live')) fail(); });
 })();
 </script>
 </body>
