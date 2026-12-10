@@ -1,0 +1,49 @@
+name: Update projects
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # daily, 09:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit projects.json
+  actions: write    # dispatch deploy.yml
+
+concurrency:
+  group: update-projects
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Regenerate projects.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_projects.py
+      - name: Commit and push if changed
+        id: commit
+        run: |
+          if [ -n "$(git status --porcelain projects.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add projects.json
+            git commit -m "chore: update projects.json"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "projects.json unchanged"
+          fi
+      # Pushes made with GITHUB_TOKEN do not trigger other workflows, so deploy explicitly.
+      # (workflow_dispatch via GITHUB_TOKEN is the documented exception; deploy.yml has that trigger.)
+      - name: Trigger deploy
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main

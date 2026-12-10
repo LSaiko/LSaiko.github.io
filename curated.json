@@ -1,0 +1,322 @@
+{
+  "imaging": [
+    {
+      "name": "thoravis",
+      "href": "https://github.com/LSaiko/thoravis",
+      "lang": "py",
+      "desc": "Multi-label chest X-ray classifier. ViT-B/16 backbone, CLAHE preprocessing, Grad-CAM heatmaps over the 15-class NIH ChestX-ray14 dataset.",
+      "tags": [
+        "PyTorch",
+        "ViT",
+        "Grad-CAM"
+      ]
+    },
+    {
+      "name": "Melanoma-Skin-Classifier",
+      "href": "https://github.com/LSaiko/Melanoma-Skin-Classifier",
+      "lang": "py",
+      "desc": "ResNet-18 melanoma classifier on HAM10000 with Grad-CAM heatmaps, lesion bounding boxes, and per-prediction confidence.",
+      "tags": [
+        "ResNet-18",
+        "HAM10000",
+        "XAI"
+      ]
+    },
+    {
+      "name": "xray-gradcam",
+      "href": "https://github.com/LSaiko/xray-gradcam",
+      "lang": "py",
+      "desc": "Grad-CAM explainability tooling for chest X-ray pneumonia detection — visualizing the regions driving each decision.",
+      "tags": [
+        "Grad-CAM",
+        "Pneumonia"
+      ]
+    },
+    {
+      "name": "polyp_segmentation",
+      "href": "https://github.com/LSaiko/polyp_segmentation",
+      "lang": "py",
+      "desc": "LightUNet experimentation for colonoscopy polyp segmentation — a lightweight architecture for pixel-level detection.",
+      "tags": [
+        "LightUNet",
+        "Segmentation"
+      ]
+    },
+    {
+      "name": "Reti-ves-seg",
+      "href": "https://github.com/LSaiko/Reti-ves-seg",
+      "lang": "py",
+      "desc": "Retinal vessel segmentation on DRIVE. 2-channel CLAHE + Frangi U-Net (F1 0.833 inside FOV), served via FastAPI.",
+      "tags": [
+        "U-Net",
+        "CLAHE+Frangi",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "Opti-TracT",
+      "href": "https://github.com/LSaiko/Opti-TracT",
+      "lang": "py",
+      "desc": "Real-time laparoscopic surgical instrument detection and tracking using YOLOv8s paired with ByteTracker.",
+      "tags": [
+        "YOLOv8s",
+        "ByteTrack"
+      ]
+    },
+    {
+      "name": "Arry-fibulator",
+      "href": "https://github.com/LSaiko/Arry-fibulator",
+      "lang": "py",
+      "desc": "Patient-specific ECG arrhythmia detection. Calibrate-then-detect anomaly scoring — 100% per-patient episode detection on MIT-BIH.",
+      "tags": [
+        "ECG",
+        "MIT-BIH"
+      ]
+    },
+    {
+      "name": "Bone-R",
+      "href": "https://github.com/LSaiko/Bone-R",
+      "lang": "py",
+      "desc": "Bone-fracture detection and localization on X-rays. YOLOv8m on a harmonized FracAtlas + GRAZPEDWRI-DX + MURA merge.",
+      "tags": [
+        "YOLOv8m",
+        "Detection"
+      ]
+    },
+    {
+      "name": "Reti-dia-grad",
+      "href": "https://github.com/LSaiko/Reti-dia-grad",
+      "lang": "py",
+      "desc": "EfficientNet-B3 diabetic retinopathy grading with Grad-CAM explainability, trained on merged APTOS+EyePACS fundus photos.",
+      "tags": [
+        "EfficientNet-B3",
+        "Grad-CAM"
+      ]
+    },
+    {
+      "name": "MicroCC",
+      "href": "https://github.com/LSaiko/MicroCC",
+      "lang": "py",
+      "desc": "YOLOv8 nucleus-detection pipeline for counting cells in fluorescence microscopy — 0.979 val mAP@50, count MAE 3.2.",
+      "tags": [
+        "YOLOv8",
+        "Microscopy"
+      ]
+    },
+    {
+      "name": "NerveUS-Seg",
+      "href": "https://github.com/LSaiko/NerveUS-Seg",
+      "lang": "py",
+      "desc": "U-Net (ResNet34) ultrasound nerve segmentation, with a documented test-time-augmentation and seed-variance log.",
+      "tags": [
+        "U-Net",
+        "TTA"
+      ]
+    }
+  ],
+  "regulatory": [
+    {
+      "name": "SaMD-Val-Kit",
+      "href": "https://github.com/LSaiko/SaMD-Val-Kit",
+      "lang": "py",
+      "desc": "Generates FDA/IEC-compliant SaMD validation packages: IQ/OQ/PQ protocols, ISO 14971 risk management, IEC 62304 lifecycle, SBOM.",
+      "tags": [
+        "IEC 62304",
+        "IQ/OQ/PQ"
+      ]
+    },
+    {
+      "name": "sop-review-tool",
+      "href": "https://github.com/LSaiko/sop-review-tool",
+      "lang": "py",
+      "desc": "AI-powered 21 CFR 820 SOP compliance reviewer. Preliminary gap analysis for medical-device QMS documents.",
+      "tags": [
+        "21 CFR 820",
+        "Claude"
+      ]
+    },
+    {
+      "name": "foremode",
+      "href": "https://github.com/LSaiko/foremode",
+      "lang": "py",
+      "desc": "AIAG-VDA 2019 pFMEA generator suite across 3 device scenarios, mapped to ISO 13485 / ISO 11607.",
+      "tags": [
+        "AIAG-VDA",
+        "openpyxl"
+      ]
+    },
+    {
+      "name": "grr-analysis-tool",
+      "href": "https://github.com/LSaiko/grr-analysis-tool",
+      "lang": "py",
+      "desc": "AIAG MSA 4th Edition Gauge R&R analysis, generating PDF reports for 21 CFR 820.72 compliance.",
+      "tags": [
+        "Gauge R&R",
+        "MSA"
+      ]
+    },
+    {
+      "name": "transfer-readiness-dashboard",
+      "href": "https://github.com/LSaiko/transfer-readiness-dashboard",
+      "lang": "py",
+      "desc": "GMP-formatted manufacturing transfer readiness dashboard — 77 SKUs across 6 weighted quality domains.",
+      "tags": [
+        "GMP",
+        "Dashboard"
+      ]
+    },
+    {
+      "name": "traceability-matrix-dhf",
+      "href": "https://github.com/LSaiko/traceability-matrix-dhf",
+      "lang": "ts",
+      "desc": "DHF traceability matrix for SaMD: requirements → design → verification → validation → ISO 14971 risk controls, three-band link confidence.",
+      "tags": [
+        "DHF",
+        "FastAPI+React"
+      ]
+    },
+    {
+      "name": "ml-samd-validator",
+      "href": "https://github.com/LSaiko/ml-samd-validator",
+      "lang": "ts",
+      "desc": "FDA GMLP + PCCP validation evidence for ML-based SaMD: drift detection, subgroup fairness, PCCP change evaluation.",
+      "tags": [
+        "GMLP",
+        "PCCP"
+      ]
+    },
+    {
+      "name": "part11-audit-trail",
+      "href": "https://github.com/LSaiko/part11-audit-trail",
+      "lang": "ts",
+      "desc": "21 CFR Part 11 audit trail: hash-chained append-only log with Ed25519 e-signatures, built to ALCOA+ principles.",
+      "tags": [
+        "Part 11",
+        "Ed25519"
+      ]
+    },
+    {
+      "name": "capa-tracker",
+      "href": "https://github.com/LSaiko/capa-tracker",
+      "lang": "ts",
+      "desc": "CAPA / nonconformance workflow under 21 CFR 820.100 with confidence-banded root-cause assistance.",
+      "tags": [
+        "CAPA",
+        "820.100"
+      ]
+    }
+  ],
+  "health": [
+    {
+      "name": "contagionwatcher",
+      "href": "https://github.com/LSaiko/contagionwatcher",
+      "lang": "html",
+      "desc": "Real-time U.S. disease surveillance dashboard on CDC NNDSS data — 22 diseases, all 50 states, AI situation reports.",
+      "tags": [
+        "CDC NNDSS",
+        "Claude AI"
+      ]
+    },
+    {
+      "name": "Webharvest-Pro",
+      "href": "https://github.com/LSaiko/Webharvest-Pro",
+      "lang": "html",
+      "desc": "A web scraping program built for downstream data analysis workflows.",
+      "tags": [
+        "Scraping"
+      ]
+    },
+    {
+      "name": "rsvp-speed-reader",
+      "href": "https://github.com/LSaiko/rsvp-speed-reader",
+      "lang": "html",
+      "desc": "An RSVP-style speed reading tool that streams text one word at a time to lift reading pace.",
+      "tags": [
+        "RSVP",
+        "Web"
+      ]
+    },
+    {
+      "name": "NER-ET",
+      "href": "https://github.com/LSaiko/NER-ET",
+      "lang": "py",
+      "desc": "Named-entity extraction API — BERT classifies, a Claude resolver disambiguates borderline spans, served over FastAPI.",
+      "tags": [
+        "BERT",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "SentiA-D",
+      "href": "https://github.com/LSaiko/SentiA-D",
+      "lang": "py",
+      "desc": "Sentiment analysis pairing a DistilBERT classifier with a Claude synthesizer for low-confidence predictions.",
+      "tags": [
+        "DistilBERT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Zero-Shoty",
+      "href": "https://github.com/LSaiko/Zero-Shoty",
+      "lang": "py",
+      "desc": "Zero-shot text classification with BART-MNLI and a Claude label advisor for ambiguous label sets.",
+      "tags": [
+        "BART-MNLI",
+        "Zero-shot"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "name": "saucedemo-automation",
+      "href": "https://github.com/LSaiko/saucedemo-automation",
+      "lang": "py",
+      "desc": "Selenium WebDriver + pytest UI test suite — Page Object Model, Pillow visual regression, GitHub Actions CI matrix.",
+      "tags": [
+        "Selenium",
+        "pytest"
+      ]
+    },
+    {
+      "name": "cross-browser-grid",
+      "href": "https://github.com/LSaiko/cross-browser-grid",
+      "lang": "py",
+      "desc": "One pytest POM suite run against Chrome, Firefox, and Edge via Selenium Grid on Docker Compose.",
+      "tags": [
+        "Selenium Grid",
+        "Docker"
+      ]
+    },
+    {
+      "name": "demoblaze-ci-framework",
+      "href": "https://github.com/LSaiko/demoblaze-ci-framework",
+      "lang": "py",
+      "desc": "Selenium + pytest CI/CD framework — parallelized with xdist, Allure reporting, Docker, GitHub Actions.",
+      "tags": [
+        "pytest-xdist",
+        "Allure"
+      ]
+    },
+    {
+      "name": "db-integrity-validation",
+      "href": "https://github.com/LSaiko/db-integrity-validation",
+      "lang": "py",
+      "desc": "API write → Postgres read verification tests, checking data integrity end-to-end with pytest and psycopg.",
+      "tags": [
+        "Postgres",
+        "psycopg"
+      ]
+    },
+    {
+      "name": "double-booked",
+      "href": "https://github.com/LSaiko/double-booked",
+      "lang": "py",
+      "desc": "Hybrid API + UI test automation, combining requests-based API checks with Selenium page objects.",
+      "tags": [
+        "API testing",
+        "Hybrid"
+      ]
+    }
+  ]
+}
