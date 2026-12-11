@@ -3,6 +3,10 @@
 A single-file, dependency-free landing page showcasing all public projects across
 medical imaging AI, FDA/ISO regulatory tooling, and public-health data products.
 
+![Portfolio preview](assets/preview.png)
+
+_Screenshot of `index.html` (top of page) captured with headless Chrome at 1280x900._
+
 Live repository data (repo count, stars, primary language, per-project stars/forks
 and last-updated time) is fetched at runtime from the GitHub REST API, with a 30-minute
 `localStorage` cache and a graceful fallback to the static figures baked into the page.
