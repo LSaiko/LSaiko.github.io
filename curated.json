@@ -112,6 +112,17 @@
         "U-Net",
         "TTA"
       ]
+    },
+    {
+      "name": "P-XDD",
+      "href": "https://github.com/LSaiko/P-XDD",
+      "lang": "py",
+      "desc": "In progress: dental panoramic X-ray detector for caries, calculus and periapical lesions. Scaffold only (YOLOv8 + FastAPI + Gradio demo); no trained weights yet.",
+      "tags": [
+        "YOLOv8",
+        "FastAPI",
+        "Gradio"
+      ]
     }
   ],
   "regulatory": [
@@ -211,7 +222,7 @@
       "name": "contagionwatcher",
       "href": "https://github.com/LSaiko/contagionwatcher",
       "lang": "html",
-      "desc": "Real-time U.S. disease surveillance dashboard on CDC NNDSS data — 22 diseases, all 50 states, AI situation reports.",
+      "desc": "Work in progress: U.S. disease surveillance dashboard on CDC NNDSS data — 22 diseases, all 50 states, AI situation reports. Hosting is still local; cloud move planned.",
       "tags": [
         "CDC NNDSS",
         "Claude AI"
